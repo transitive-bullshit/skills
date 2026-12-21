@@ -17,18 +17,19 @@
     "fix:lint": "oxlint --fix",
     "test:skills": "python3 scripts/skillset.py check",
     "test:upstream": "python3 scripts/upstream.py check",
-    "test:installer": "python3 -m unittest discover -s tests"
+    "test:installer": "python3 -m unittest discover -s tests",
+    "test:types": "tsc --noEmit"
   },
   "devDependencies": {
-    "@fisch0920/config": "^2.5.0",
-    "@types/node": "^26.6.6",
-    "lint-staged": "^17.6.0",
-    "npm-run-all2": "^9.0.4",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": "^7.0.2007",
+    "@fisch0920/config": "^3.0.0",
+    "@types/node": "^26.6.12",
+    "lint-staged": "^17.7.0",
+    "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "simple-git-hooks": "^2.14.0",
-    "typescript": "^7.0.2"
+    "tsrs": "^7.1.0",
+    "typescript": "^7.1.2"
   },
   "simple-git-hooks": {
     "pre-commit": "npx lint-staged"
@@ -40,7 +41,7 @@
     ]
   },
   "engines": {
-    "node": ">=22.18"
+    "node": "^22.18.0 || >=24"
   },
-  "packageManager": "pnpm@12.3.4"
+  "packageManager": "pnpm@12.30.1"
 }

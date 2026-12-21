@@ -31,7 +31,7 @@ Doc files are lowercase: `readme.md`, `license`, `contributing.md`. AGENTS.md st
 - **Tooling devDependencies:**
   - `@fisch0920/config` (shared tsconfig, oxlint, oxfmt, and ts-reset)
   - TypeScript 7
-  - `oxlint` with `oxlint-tsgolint` (type-aware lint)
+  - `oxlint` with `tsrs` (type-aware lint)
   - `oxfmt`
   - `npm-run-all2`
   - `simple-git-hooks` and `lint-staged`
