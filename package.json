@@ -21,7 +21,7 @@
     "test:types": "tsc --noEmit"
   },
   "devDependencies": {
-    "@fisch0920/config": "^3.0.0",
+    "@fisch0920/config": "^3.0.1",
     "@types/node": "^26.6.12",
     "lint-staged": "^17.7.0",
     "npm-run-all2": "^9.1.0",
