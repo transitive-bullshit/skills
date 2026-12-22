@@ -1,5 +1,5 @@
 diff --git a/SKILL.md b/SKILL.md
-index c89325f..ac849b4 100644
+index c89325f..b1e8c68 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,13 +1,13 @@
@@ -18,6 +18,24 @@ index c89325f..ac849b4 100644
  
  ## Show the failure, not the difference
  
+@@ -67,7 +67,7 @@ Flex items shrink by default, but never below their content's minimum width. A r
+ 
+ Set `flex-shrink: 0` on icons, avatars, checkboxes and icon buttons, or a tight row squashes a circle into a capsule. It goes on the flex item, which is the wrapper when there is one.
+ 
+-Set `min-width: 0` on the child that holds text and `minmax(0, 1fr)` on a `1fr` grid track. Without them a long word, URL, ID or wide table pushes the layout past the viewport. Ellipsis and `overflow-wrap: break-word` do nothing in a flex child until it has `min-width: 0`. See [spacing-and-adaptivity.md](spacing-and-adaptivity.md#say-which-children-shrink).
++Set `min-width: 0` on the child that holds text and `minmax(0, 1fr)` on a `1fr` grid track. Without them a long word, URL, ID or wide table pushes the layout past the viewport. Truncating text nested inside a flex child, and `overflow-wrap: break-word`, do nothing until that flex child has `min-width: 0`. A flex child that itself sets `overflow: hidden`, as `truncate` does, can already shrink. See [spacing-and-adaptivity.md](spacing-and-adaptivity.md#say-which-children-shrink).
+ 
+ ## Plan for growth and clipping
+ 
+@@ -80,7 +80,7 @@ Never park a critical action where resizing, zoom or scrolling clips it. Keep it
+ | Detection pattern | Fix |
+ | --- | --- |
+ | `grid-template-columns: … 1fr` on a track holding long text or a wide table | `minmax(0, 1fr)` |
+-| `text-overflow: ellipsis`, `truncate` or `overflow-wrap` on a flex child with no `min-width: 0` | `min-width: 0` on the flex child |
++| Truncating text nested in a flex child, or `overflow-wrap: break-word` on one, where the child has visible overflow and no `min-width: 0` | `min-width: 0` on the flex child |
+ | `border-radius: 50%`, `rounded-full` or an `<svg>` on a flex child with no `flex-shrink: 0` | `flex-shrink: 0` on the flex item |
+ | `width: 100vw` | `width: 100%`; `100vw` includes the scrollbar and scrolls horizontally on desktop |
+ | `height: 100vh` on a full-height mobile pane | `100dvh` tracks the toolbar. The on-screen keyboard resizes only the visual viewport, so keep the bottom action in stable chrome |
 diff --git a/reporting.md b/reporting.md
 index 57ae184..2951005 100644
 --- a/reporting.md
@@ -29,4 +47,29 @@ index 57ae184..2951005 100644
 +The severity ladder and format for a standalone review.
  
  **Severity.** `HIGH` blocks content or an action at a supported viewport. Clipping or overlap at 320px width or 200% zoom is always `HIGH`, as is truncated content with no way to the full value. So is content past a scroll edge or behind a disclosure with no visible cue. `MEDIUM` harms hierarchy, reading order or adaptability. `LOW` is isolated alignment or spacing polish.
+ 
+diff --git a/spacing-and-adaptivity.md b/spacing-and-adaptivity.md
+index f49cab3..04f6020 100644
+--- a/spacing-and-adaptivity.md
++++ b/spacing-and-adaptivity.md
+@@ -140,13 +140,17 @@ A query styles only descendants of the container, never the container itself. `c
+ <!-- Good: the avatar keeps its size, and the name shrinks and truncates -->
+ <div class="flex items-center gap-2">
+   <img class="size-8 shrink-0 rounded-full" src="…" alt="">
+-  <span class="min-w-0 truncate">A very long display name</span>
++  <div class="min-w-0">
++    <p class="truncate">A very long display name</p>
++  </div>
+ </div>
+ 
+-<!-- Bad: the name refuses to shrink, so the row overflows or squashes the avatar into a capsule -->
++<!-- Bad: the wrapper refuses to shrink below the name, so the row overflows or squashes the avatar into a capsule -->
+ <div class="flex items-center gap-2">
+   <img class="size-8 rounded-full" src="…" alt="">
+-  <span class="truncate">A very long display name</span>
++  <div>
++    <p class="truncate">A very long display name</p>
++  </div>
+ </div>
+ ```
  

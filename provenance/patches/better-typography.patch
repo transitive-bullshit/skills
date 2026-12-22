@@ -38,7 +38,7 @@ index 0939acb..f972034 100644
  - Size the input up on mobile (`text-base sm:text-sm`). Changes how it looks on small screens.
  - Keep `font-size: 16px` and render the intended size with `transform: scale()`. Identical at every viewport, more code to maintain.
 diff --git a/reporting.md b/reporting.md
-index cc6b4cf..607af56 100644
+index cc6b4cf..0598eec 100644
 --- a/reporting.md
 +++ b/reporting.md
 @@ -1,8 +1,8 @@
@@ -48,7 +48,7 @@ index cc6b4cf..607af56 100644
 +The severity ladder and format for a standalone review.
  
 -**Severity.** `HIGH` makes text unreadable, truncates content with no way back to it or clips text at 320px width or 200% zoom. The last two are `better-interface` escalation triggers, so they stay `HIGH` however minor the surface. `MEDIUM` misses an exact value under **Measured, not preferred** in [SKILL.md](SKILL.md), or breaks the type system or the visual heading hierarchy. `LOW` is isolated polish.
-+**Severity.** `HIGH` makes text unreadable, truncates content with no way back to it or clips text at 320px width or 200% zoom. The last two remain `HIGH` however minor the surface. `MEDIUM` misses an exact value under **Measured, not preferred** in [SKILL.md](SKILL.md), or breaks the type system or the visual heading hierarchy. `LOW` is isolated polish.
++**Severity.** `HIGH` makes text unreadable, truncates content with no way back to it or clips text at 320px width or 200% zoom. The last two remain `HIGH` however minor the surface. `MEDIUM` is a supported legibility, layout or interaction problem under **Measured, not preferred** in [SKILL.md](SKILL.md), or breaks the type system or the visual heading hierarchy. `LOW` is isolated polish.
  
  **Format.** Group findings under the principle each violates, ordered by severity, one row per root cause listing every location it appears in:
  
