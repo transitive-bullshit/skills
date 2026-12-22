@@ -85,7 +85,7 @@ Wrap movement, scale and blur in `@media (prefers-reduced-motion: no-preference)
 
 ## Nothing the user needs runs on a timer
 
-Moving, blinking or scrolling content needs a visible pause control once it lasts more than 5 seconds. Auto-updating content needs one however long it runs, and a frequency control counts (2.2.2). Toasts carrying an action or an error stay until dismissed. The rules are in [motion-and-zoom.md](motion-and-zoom.md).
+Moving, blinking or scrolling content that starts automatically, lasts more than 5 seconds and sits beside other content needs a visible way to pause, stop or hide it. Auto-updating content that starts automatically beside other content needs one however long it runs, and a frequency control counts. Essential motion or updating is exempt (2.2.2). Toasts carrying an action or an error stay until dismissed. The rules are in [motion-and-zoom.md](motion-and-zoom.md).
 
 ## Announce dynamic content
 
@@ -113,7 +113,7 @@ Text must survive 200% resize (1.4.4), and the page must reflow at 320px width w
 | `<div onClick` or `<span onClick` | Use `<button>`, or `<a href>` when it navigates |
 | `role="button"` or `role="tab"` with no `onKeyDown` | Use the native element, or implement the APG key map |
 | `tabIndex={1}` or any positive `tabindex` | Fix the DOM order and use `0` |
-| `overflow: auto` or `overflow-x: auto` on a container with no focusable child | `tabindex="0"`, `role="region"` and an accessible name |
+| `overflow: auto` or `overflow-x: auto` on a container with no focusable child | `tabindex="0"` and an accessible name; add `role="region"` only on a neutral element, or on a neutral wrapper that scrolls |
 | `disabled={!isValid}` on a submit button | Keep it enabled and validate on submit |
 | `{msg && <div role="status">`, region mounted with its text | Render the empty region first and update its text |
 | `aria-live="assertive"` on a success toast | `role="status"` |

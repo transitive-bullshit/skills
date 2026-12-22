@@ -26,9 +26,18 @@ index 0000000..57b46f1
 +OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 +SOFTWARE.
 diff --git a/SKILL.md b/SKILL.md
-index 72bc823..53fc184 100644
+index 72bc823..34f982d 100644
 --- a/SKILL.md
 +++ b/SKILL.md
+@@ -608,7 +608,7 @@ When multiple elements enter together, stagger their appearance. Each element an
+ .item {
+   opacity: 0;
+   transform: translateY(8px);
+-  animation: fadeIn 300ms var(--ease-out) forwards;
++  animation: fadeIn 300ms var(--ease-out, ease-out) forwards;
+ }
+ 
+ .item:nth-child(1) {
 @@ -632,7 +632,7 @@ When multiple elements enter together, stagger their appearance. Each element an
  }
  ```

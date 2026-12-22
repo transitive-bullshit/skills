@@ -61,13 +61,14 @@
           "Preserve the existing concise, scoped discovery description.",
           "Preserve existing Codex invocation policy and UI metadata.",
           "Make the existing criteria self-contained instead of referring to the uninstalled better-interface router.",
-          "Keep the self-contained severity list in the new reporting.md; route motion recipes to better-ui because better-motion is not installed."
+          "Keep the self-contained severity list in the new reporting.md; route motion recipes to better-ui because better-motion is not installed.",
+          "Restore the WCAG 2.2.2 applicability conditions and keep native roles on focusable scrollers."
         ],
         "sourceSkillSha256": "61e2d7a619c3f9dcc8377fff0b7a4052e96e9e1307b75af0343f6da6105a2602",
-        "effectiveSkillSha256": "58c0b222296b6774c3cc10b7247deb3f8d7f8dd9ac431de53fa9e5ee95a183f8",
+        "effectiveSkillSha256": "d3b7a9010f90e57b642c03d0e29913c1915fa62b1129b8b3a08e956a94a973d7",
         "snapshotSha256": "95bd566b5e6a991fc55cf32c5c9d78e139fcf5a427c4252c482c4370125aa3ee",
-        "patchSha256": "182738740336a639afd2920a548e3c02a85fe114cdd1a4db263b0a37943d2e73",
-        "effectiveSha256": "f1654afd78df2d20fc49068cad3a4063e7a42440227a1fbe2623e0399c661110"
+        "patchSha256": "3cd82158008311182832d109b8a9559becf212597b5e0a949bd91f7f6b4a03ae",
+        "effectiveSha256": "c6c87b7405d524887283b00486c3c7aaaa4e07ef54883c9797d8bfa630bec04b"
       }
     },
     "better-colors": {
@@ -134,13 +135,14 @@
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
           "Preserve existing Codex invocation policy and UI metadata.",
-          "Route animation to better-ui because better-motion is not installed; omit the better-interface reference."
+          "Route animation to better-ui because better-motion is not installed; omit the better-interface reference.",
+          "Limit the min-width rule to flex children whose own overflow is visible."
         ],
         "sourceSkillSha256": "1678ef28c62e5d915fc216f318d629ca48cc213be24e3adad0a56ce25625506e",
-        "effectiveSkillSha256": "ecdf543194a594ef4229a50ab4daab3b1bae4a7dc4f49b51b80e7a4f08b513c6",
+        "effectiveSkillSha256": "e4f0ce862046a6b948e0ca5458c5ab35c5710c399507c7d4bd381b1592261d35",
         "snapshotSha256": "0ef800d73d9adc083ce59c8efd1c883e2b2d799f14d96b85db9a0560e9cda4c2",
-        "patchSha256": "507e305beb3fd6d001934449273a71c99d6823200998777fed530b67e337f4e4",
-        "effectiveSha256": "62e0541c622c8b1d749bd406b93fd423d72aaa16c3fbac27481f6e6b037a86d9"
+        "patchSha256": "420fdf6cd72a8918ba6868ea1ff7342376cefd55116da68e80d10ca7668346e0",
+        "effectiveSha256": "cce7a64cdbe0edc3b59d8fb3b9e21eae43ddc3fc3843498ba74ce8fda9fbf949"
       }
     },
     "better-typography": {
@@ -177,8 +179,8 @@
         "sourceSkillSha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
         "effectiveSkillSha256": "d6f3902dd4e6a408c4242235c049818910aa2be056c58eab5480e4d4fb461b2a",
         "snapshotSha256": "c1148e1654f7193616cdb60c0a91868e8deadb0abfb4576c93aefb8c22a31788",
-        "patchSha256": "2ef744cd9a211e6352dcc0bd306758c813c2a53d70e0c75481aa3977929d4a81",
-        "effectiveSha256": "bf5e3dcdf318a16595ea876d0dd5dc6a01d898e95696848791944a832100d609"
+        "patchSha256": "36b386e287e292058f461980f7b1e0dbeec8f3cec40dfba19f43c9d1b720d33f",
+        "effectiveSha256": "fe2afdec4ca5d9efcdfed7c968d970e2e0683992e6be3f68c18f89b07b109d27"
       }
     },
     "better-ui": {
@@ -563,11 +565,12 @@
         "status": "latest",
         "localChanges": [
           "Package the upstream MIT notice alongside the effective skill; invocation policy is unchanged.",
-          "Remove links to the uninstalled choreograph skill."
+          "Remove links to the uninstalled choreograph skill.",
+          "Add a fallback easing to the stagger recipe so items stay visible without the token."
         ],
         "snapshotSha256": "5ea7e6e5ab2c9f254faf21a9cd6a906eb3c7d4e386ff157063875bf42a4661a5",
-        "patchSha256": "c45aa3ddd83648b8b32436563c9dffb036f2ce9223697c7108af27666ef14dd4",
-        "effectiveSha256": "fd371471a05230aeb03eef323d1605aaedc843020d61743948463332d9012dc2"
+        "patchSha256": "1de266d95b4c6a87343ec49b09311437d465256a9e373a4650972cfec9ebb8cd",
+        "effectiveSha256": "da4b8376719dbac09a6677df027c4733e15fb33926b6cefbe2d59b8ebbfb6e76"
       }
     },
     "eval-skills": {

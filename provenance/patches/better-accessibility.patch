@@ -1,5 +1,5 @@
 diff --git a/SKILL.md b/SKILL.md
-index 3197a11..e61a0eb 100644
+index 3197a11..580744e 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,6 +1,6 @@
@@ -19,7 +19,7 @@ index 3197a11..e61a0eb 100644
  
  ## Criteria, not conventions
  
-@@ -81,7 +81,7 @@ Inactive controls and logos are exempt. Use `better-colors` to measure the rende
+@@ -81,11 +81,11 @@ Inactive controls and logos are exempt. Use `better-colors` to measure the rende
  
  ## Honor prefers-reduced-motion
  
@@ -27,6 +27,33 @@ index 3197a11..e61a0eb 100644
 +Wrap movement, scale and blur in `@media (prefers-reduced-motion: no-preference)` so they are opt-in. Opacity fades, loading spinners, instant state changes and a brief press scale stay outside it. Under reduced motion, kill parallax and autoplay entirely. The fallback recipe is `better-ui`'s. See [motion-and-zoom.md](motion-and-zoom.md).
  
  ## Nothing the user needs runs on a timer
+ 
+-Moving, blinking or scrolling content needs a visible pause control once it lasts more than 5 seconds. Auto-updating content needs one however long it runs, and a frequency control counts (2.2.2). Toasts carrying an action or an error stay until dismissed. The rules are in [motion-and-zoom.md](motion-and-zoom.md).
++Moving, blinking or scrolling content that starts automatically, lasts more than 5 seconds and sits beside other content needs a visible way to pause, stop or hide it. Auto-updating content that starts automatically beside other content needs one however long it runs, and a frequency control counts. Essential motion or updating is exempt (2.2.2). Toasts carrying an action or an error stay until dismissed. The rules are in [motion-and-zoom.md](motion-and-zoom.md).
+ 
+ ## Announce dynamic content
+ 
+@@ -113,7 +113,7 @@ Text must survive 200% resize (1.4.4), and the page must reflow at 320px width w
+ | `<div onClick` or `<span onClick` | Use `<button>`, or `<a href>` when it navigates |
+ | `role="button"` or `role="tab"` with no `onKeyDown` | Use the native element, or implement the APG key map |
+ | `tabIndex={1}` or any positive `tabindex` | Fix the DOM order and use `0` |
+-| `overflow: auto` or `overflow-x: auto` on a container with no focusable child | `tabindex="0"`, `role="region"` and an accessible name |
++| `overflow: auto` or `overflow-x: auto` on a container with no focusable child | `tabindex="0"` and an accessible name; add `role="region"` only on a neutral element, or on a neutral wrapper that scrolls |
+ | `disabled={!isValid}` on a submit button | Keep it enabled and validate on submit |
+ | `{msg && <div role="status">`, region mounted with its text | Render the empty region first and update its text |
+ | `aria-live="assertive"` on a success toast | `role="status"` |
+diff --git a/focus-and-keyboard.md b/focus-and-keyboard.md
+index 84e8448..3e2470f 100644
+--- a/focus-and-keyboard.md
++++ b/focus-and-keyboard.md
+@@ -61,7 +61,7 @@ Target `<main id="main">` and visually hide the link until focused:
+ 
+ `tabindex="0"` is only for custom interactive elements that aren't natively focusable. `tabindex="-1"` suits headings you move focus to, modal containers and roving-tabindex members. Where a positive value was patching the order, fix the DOM order instead.
+ 
+-A scroll container with no focusable content is the one static element that takes `tabindex="0"`, so the keyboard can scroll it (2.1.1). Give it `role="region"` and an accessible name. Not every browser focuses a scroller on its own.
++A scroll container with no focusable content is the one static element that takes `tabindex="0"`, so the keyboard can scroll it (2.1.1). Give it an accessible name, with `role="region"` when it is a neutral element such as a `div`. Keep the native role of a list or landmark; to use a region there, move the scrolling to a neutral wrapper. Not every browser focuses a scroller on its own.
+ 
+ ### Roving tabindex
  
 diff --git a/motion-and-zoom.md b/motion-and-zoom.md
 index 8b21940..410963d 100644

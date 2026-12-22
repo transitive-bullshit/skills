@@ -2,7 +2,7 @@
 
 The severity ladder and format for a standalone review.
 
-**Severity.** `HIGH` makes text unreadable, truncates content with no way back to it or clips text at 320px width or 200% zoom. The last two remain `HIGH` however minor the surface. `MEDIUM` misses an exact value under **Measured, not preferred** in [SKILL.md](SKILL.md), or breaks the type system or the visual heading hierarchy. `LOW` is isolated polish.
+**Severity.** `HIGH` makes text unreadable, truncates content with no way back to it or clips text at 320px width or 200% zoom. The last two remain `HIGH` however minor the surface. `MEDIUM` is a supported legibility, layout or interaction problem under **Measured, not preferred** in [SKILL.md](SKILL.md), or breaks the type system or the visual heading hierarchy. `LOW` is isolated polish.
 
 **Format.** Group findings under the principle each violates, ordered by severity, one row per root cause listing every location it appears in:
 

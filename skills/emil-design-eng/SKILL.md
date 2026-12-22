@@ -608,7 +608,7 @@ When multiple elements enter together, stagger their appearance. Each element an
 .item {
   opacity: 0;
   transform: translateY(8px);
-  animation: fadeIn 300ms var(--ease-out) forwards;
+  animation: fadeIn 300ms var(--ease-out, ease-out) forwards;
 }
 
 .item:nth-child(1) {

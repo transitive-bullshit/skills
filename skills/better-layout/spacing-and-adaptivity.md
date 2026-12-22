@@ -140,13 +140,17 @@ A query styles only descendants of the container, never the container itself. `c
 <!-- Good: the avatar keeps its size, and the name shrinks and truncates -->
 <div class="flex items-center gap-2">
   <img class="size-8 shrink-0 rounded-full" src="…" alt="">
-  <span class="min-w-0 truncate">A very long display name</span>
+  <div class="min-w-0">
+    <p class="truncate">A very long display name</p>
+  </div>
 </div>
 
-<!-- Bad: the name refuses to shrink, so the row overflows or squashes the avatar into a capsule -->
+<!-- Bad: the wrapper refuses to shrink below the name, so the row overflows or squashes the avatar into a capsule -->
 <div class="flex items-center gap-2">
   <img class="size-8 rounded-full" src="…" alt="">
-  <span class="truncate">A very long display name</span>
+  <div>
+    <p class="truncate">A very long display name</p>
+  </div>
 </div>
 ```
 

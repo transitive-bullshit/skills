@@ -61,7 +61,7 @@ Target `<main id="main">` and visually hide the link until focused:
 
 `tabindex="0"` is only for custom interactive elements that aren't natively focusable. `tabindex="-1"` suits headings you move focus to, modal containers and roving-tabindex members. Where a positive value was patching the order, fix the DOM order instead.
 
-A scroll container with no focusable content is the one static element that takes `tabindex="0"`, so the keyboard can scroll it (2.1.1). Give it `role="region"` and an accessible name. Not every browser focuses a scroller on its own.
+A scroll container with no focusable content is the one static element that takes `tabindex="0"`, so the keyboard can scroll it (2.1.1). Give it an accessible name, with `role="region"` when it is a neutral element such as a `div`. Keep the native role of a list or landmark; to use a region there, move the scrolling to a neutral wrapper. Not every browser focuses a scroller on its own.
 
 ### Roving tabindex
 
