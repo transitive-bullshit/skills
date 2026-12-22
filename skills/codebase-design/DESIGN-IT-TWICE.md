@@ -18,7 +18,7 @@ Show this to the user, then immediately proceed to Step 2. The user reads and th
 
 ### 2. Spawn sub-agents
 
-Use independent subagents for meaningfully different alternatives when the host supports them and parallel work helps. Otherwise compare the alternatives directly. Choose the number to fit the design space; each proposal should explore a distinct interface.
+Use independent subagents, each with a fresh context window, for meaningfully different alternatives when the host supports them and parallel work helps. Otherwise compare the alternatives directly. Choose the number to fit the design space; each proposal should explore a distinct interface.
 
 Prompt each sub-agent with a separate technical brief (file paths, coupling details, dependency category from [DEEPENING.md](DEEPENING.md), what sits behind the seam). The brief is independent of the user-facing problem-space explanation in Step 1. Give each agent a different design constraint:
 

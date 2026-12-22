@@ -1,7 +1,7 @@
-diff --git a/AGENTS.md b/AGENTS.md
+diff --git a/REFERENCE.md b/REFERENCE.md
 index 4e340a5..5850e37 100644
---- a/AGENTS.md
-+++ b/AGENTS.md
+--- a/REFERENCE.md
++++ b/REFERENCE.md
 @@ -113,7 +113,7 @@ Waterfalls are the #1 performance killer. Each sequential await adds full networ
  
  When a branch uses `await` for a flag or remote value and also requires a **cheap synchronous** condition (local props, request metadata, already-loaded state), evaluate the cheap condition **first**. Otherwise you pay for the async call even when the compound condition can never be true.
@@ -30,7 +30,7 @@ index 4e340a5..5850e37 100644
  ### 3.4 Cross-Request LRU Caching
  
 diff --git a/SKILL.md b/SKILL.md
-index 237988d..3c0a54c 100644
+index f5a51b9..c079081 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,6 +1,6 @@

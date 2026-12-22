@@ -2,17 +2,17 @@
   "version": 1,
   "method": "reviewed-synthesis",
   "recipeVersion": 2,
-  "verifiedAt": "2026-10-18T20:35:14.478231+00:00",
+  "verifiedAt": "2026-12-22T09:29:58.011462+00:00",
   "sourceNaming": "Every source basename SKILL.md is stored as SKILL.upstream.md; all file bytes and Git modes are unchanged. Repository LICENSE is included separately from the skill subtree.",
   "sources": [
     {
       "id": "mattpocock-tdd",
       "repository": "mattpocock/skills",
-      "commit": "49dd158d1076134a641b33efb035946536778336",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "sourcePath": "skills/engineering/tdd",
-      "sourceTree": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
-      "root": "sources/mattpocock-tdd/49dd158d1076134a641b33efb035946536778336",
-      "url": "https://github.com/mattpocock/skills/tree/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd",
+      "sourceTree": "c1721392e602fd19c205036c1e79a375ffca7690",
+      "root": "sources/mattpocock-tdd/6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "url": "https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/tdd",
       "license": "MIT",
       "files": [
         {
@@ -25,8 +25,8 @@
         {
           "path": "SKILL.upstream.md",
           "upstreamPath": "skills/engineering/tdd/SKILL.md",
-          "sha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
-          "gitBlob": "01eadaa34e7c9a63a67d6dc3cce1cc81b0e49985",
+          "sha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
+          "gitBlob": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
           "gitMode": "100644"
         },
         {
@@ -55,11 +55,11 @@
     {
       "id": "dzhng-write-tests",
       "repository": "dzhng/skills",
-      "commit": "f6819cab7e0b43e59ed64551d136d65f65640e56",
-      "sourcePath": "skills/engineering/write-tests",
-      "sourceTree": "c14c020edebf68f6ae7100d134cb88cfefd168ef",
-      "root": "sources/dzhng-write-tests/f6819cab7e0b43e59ed64551d136d65f65640e56",
-      "url": "https://github.com/dzhng/skills/tree/f6819cab7e0b43e59ed64551d136d65f65640e56/skills/engineering/write-tests",
+      "commit": "e8208f78664e2af0a646c7030a223d3c45aaa454",
+      "sourcePath": "skills/implement/write-tests",
+      "sourceTree": "eeed0b4999373b6b8abd09ed62d058ebc6162a42",
+      "root": "sources/dzhng-write-tests/e8208f78664e2af0a646c7030a223d3c45aaa454",
+      "url": "https://github.com/dzhng/skills/tree/e8208f78664e2af0a646c7030a223d3c45aaa454/skills/implement/write-tests",
       "license": "MIT",
       "files": [
         {
@@ -71,9 +71,9 @@
         },
         {
           "path": "SKILL.upstream.md",
-          "upstreamPath": "skills/engineering/write-tests/SKILL.md",
-          "sha256": "8b01e20e0f4663a7a2f47275408bf89c08b47f407fd45bfd4cb40330335a1225",
-          "gitBlob": "38ed5c3dbf5ec471e528e0334cc9dfdeed4cba40",
+          "upstreamPath": "skills/implement/write-tests/SKILL.md",
+          "sha256": "895031a147731b993e366f64a680e516c2884a0213746c5b95e3e601818664f7",
+          "gitBlob": "30cdd4e20298cef55dbd6a9a80688267effc8317",
           "gitMode": "100644"
         }
       ]
@@ -81,11 +81,11 @@
     {
       "id": "dzhng-audit-tests",
       "repository": "dzhng/skills",
-      "commit": "f6819cab7e0b43e59ed64551d136d65f65640e56",
-      "sourcePath": "skills/engineering/audit-tests",
-      "sourceTree": "9cd604184afd443ceba1e48d8a4e73ed534e3f52",
-      "root": "sources/dzhng-audit-tests/f6819cab7e0b43e59ed64551d136d65f65640e56",
-      "url": "https://github.com/dzhng/skills/tree/f6819cab7e0b43e59ed64551d136d65f65640e56/skills/engineering/audit-tests",
+      "commit": "e8208f78664e2af0a646c7030a223d3c45aaa454",
+      "sourcePath": "skills/review/audit-tests",
+      "sourceTree": "778c2fd28a9a8954cde1d6d959da04dcf65712ef",
+      "root": "sources/dzhng-audit-tests/e8208f78664e2af0a646c7030a223d3c45aaa454",
+      "url": "https://github.com/dzhng/skills/tree/e8208f78664e2af0a646c7030a223d3c45aaa454/skills/review/audit-tests",
       "license": "MIT",
       "files": [
         {
@@ -97,9 +97,9 @@
         },
         {
           "path": "SKILL.upstream.md",
-          "upstreamPath": "skills/engineering/audit-tests/SKILL.md",
-          "sha256": "25cf914e1acfcf4b7c5199bc5e38dfe50400c6b7af987fd47142e21d070916b2",
-          "gitBlob": "3d0ceb48cde3b07528366ac335d7f96ec6152381",
+          "upstreamPath": "skills/review/audit-tests/SKILL.md",
+          "sha256": "20a5551166fa77d34b2b5a7169f77e17c66b5fbaecb0133ed659852796f333ee",
+          "gitBlob": "c6a3aa41cda6b66be911cb8f170a41f342d0d137",
           "gitMode": "100644"
         }
       ]
@@ -122,11 +122,11 @@
   "outputs": [
     {
       "path": "SKILL.md",
-      "sha256": "53ec8a3b55fe95fe414bdce7ab04c9f43a2b784df24ac5ea7fe92dda110e7453"
+      "sha256": "ed548005db6e1c51e1024325b624fb5d86474468331d411369be949d61f4b097"
     },
     {
       "path": "references/derivation.md",
-      "sha256": "5efa158249de0747a1b42cefcc165f122c7a0604e3feb456a0df39d27b7c1ce4"
+      "sha256": "3090d5b120b94d210e9ff35cba7d66d9d5df35b1560929d389cbaa31790a7684"
     },
     {
       "path": "references/audit.md",

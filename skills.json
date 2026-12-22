@@ -39,12 +39,12 @@
         "kind": "adopted",
         "repository": "jakubkrehel/skills",
         "path": "skills/better-accessibility/SKILL.md",
-        "commit": "c0588bb6d654eb725046f0bf9deec338c34891ab",
+        "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/licenses/jakubkrehel--skills.txt",
-          "url": "https://github.com/jakubkrehel/skills/blob/c0588bb6d654eb725046f0bf9deec338c34891ab/LICENSE",
+          "url": "https://github.com/jakubkrehel/skills/blob/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a/LICENSE",
           "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
           "spdx": "MIT",
           "note": "Verified against the pinned current upstream snapshot.",
@@ -55,18 +55,19 @@
       "upstream": {
         "snapshot": "provenance/upstream/better-accessibility",
         "patch": "provenance/patches/better-accessibility.patch",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
           "Preserve existing Codex invocation policy and UI metadata.",
-          "Make the existing criteria self-contained instead of referring to the uninstalled better-interface router."
+          "Make the existing criteria self-contained instead of referring to the uninstalled better-interface router.",
+          "Keep the self-contained severity list in the new reporting.md; route motion recipes to better-ui because better-motion is not installed."
         ],
-        "sourceSkillSha256": "df0cafe0e75a08548cf46a2a430f46c198e7e0ee9d46bdf7884c2afefb44b70e",
-        "effectiveSkillSha256": "ffaffe8fdae6a4c6462da58cbf27efa8bd7bd87f2ad32242cc39d587dac6e752",
-        "snapshotSha256": "59c14c31b68d30865c45a998258323a651c18eb26e679b540117b991edb4ae97",
-        "patchSha256": "837221894ebd3e136a3b82f85b0ce63ed269e8396f0f5534dea225264495fb0d",
-        "effectiveSha256": "3147406dd06108eaba70e5d2426e19970e52377e6b812403749e55ef26ac20a2"
+        "sourceSkillSha256": "61e2d7a619c3f9dcc8377fff0b7a4052e96e9e1307b75af0343f6da6105a2602",
+        "effectiveSkillSha256": "58c0b222296b6774c3cc10b7247deb3f8d7f8dd9ac431de53fa9e5ee95a183f8",
+        "snapshotSha256": "95bd566b5e6a991fc55cf32c5c9d78e139fcf5a427c4252c482c4370125aa3ee",
+        "patchSha256": "182738740336a639afd2920a548e3c02a85fe114cdd1a4db263b0a37943d2e73",
+        "effectiveSha256": "f1654afd78df2d20fc49068cad3a4063e7a42440227a1fbe2623e0399c661110"
       }
     },
     "better-colors": {
@@ -75,12 +76,12 @@
         "kind": "adopted",
         "repository": "jakubkrehel/skills",
         "path": "skills/better-colors/SKILL.md",
-        "commit": "c0588bb6d654eb725046f0bf9deec338c34891ab",
+        "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/licenses/jakubkrehel--skills.txt",
-          "url": "https://github.com/jakubkrehel/skills/blob/c0588bb6d654eb725046f0bf9deec338c34891ab/LICENSE",
+          "url": "https://github.com/jakubkrehel/skills/blob/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a/LICENSE",
           "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
           "spdx": "MIT",
           "note": "Verified against the pinned current upstream snapshot.",
@@ -91,18 +92,19 @@
       "upstream": {
         "snapshot": "provenance/upstream/better-colors",
         "patch": "provenance/patches/better-colors.patch",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
           "Preserve existing Codex invocation policy and UI metadata.",
-          "Make the existing criteria self-contained instead of referring to the uninstalled better-interface router."
+          "Make the existing criteria self-contained instead of referring to the uninstalled better-interface router.",
+          "Keep the self-contained severity list in the new reporting.md."
         ],
-        "sourceSkillSha256": "e74f1c413a4094dc2a73fb0baa0da2241465e01d593b0257ba995500df9b0068",
-        "effectiveSkillSha256": "42a8b5fca30fbf98ea1040dfddaea5cf8395e47aae59e1d6839261cca7216bc1",
-        "snapshotSha256": "79c20c19961447ee3326a5933b1c82070cf9b210664e557220c5e56db73c2bf3",
-        "patchSha256": "25745f27a92bb2b0707d7a1f934fc88d2cdde0d5bf9e8171f4f42fa8773abcb8",
-        "effectiveSha256": "3f1ef17ab43f2eb82039b42f53297e5f09d1dcfd922fbc1ecaf8b204fddfcdd1"
+        "sourceSkillSha256": "2cf6ea56e3dd6acae58f4d87c738ef1c636d37cc49e74544da5995f15c9f2889",
+        "effectiveSkillSha256": "d0116c7a2e84078d12866a0ddbcabef8b462e2e170170d24e858e7d8e8a2c519",
+        "snapshotSha256": "f842268749af335cc4af3a35442d8c185c6d0c83b2f4043dbf2f354edd6c0e30",
+        "patchSha256": "d2249715424a36d94bc8e61690fcc242c3e16d6c1b0e3ee1b34c38ce63ed4520",
+        "effectiveSha256": "b23e9d20471866aceaaf9483850971369bfe08760a006a43b78999f6760599b9"
       }
     },
     "better-layout": {
@@ -111,12 +113,12 @@
         "kind": "adopted",
         "repository": "jakubkrehel/skills",
         "path": "skills/better-layout/SKILL.md",
-        "commit": "c0588bb6d654eb725046f0bf9deec338c34891ab",
+        "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/licenses/jakubkrehel--skills.txt",
-          "url": "https://github.com/jakubkrehel/skills/blob/c0588bb6d654eb725046f0bf9deec338c34891ab/LICENSE",
+          "url": "https://github.com/jakubkrehel/skills/blob/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a/LICENSE",
           "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
           "spdx": "MIT",
           "note": "Verified against the pinned current upstream snapshot.",
@@ -127,17 +129,18 @@
       "upstream": {
         "snapshot": "provenance/upstream/better-layout",
         "patch": "provenance/patches/better-layout.patch",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
-          "Preserve existing Codex invocation policy and UI metadata."
+          "Preserve existing Codex invocation policy and UI metadata.",
+          "Route animation to better-ui because better-motion is not installed; omit the better-interface reference."
         ],
-        "sourceSkillSha256": "8c5883ccb23c27c39b7c58d101154ff35e032410e0dc4794be9ab7fe070c2297",
-        "effectiveSkillSha256": "74a55ee5c3ee0a99ed6e9b5ca8c2a0191c2acc37879f7f1d1376104c783e2d10",
-        "snapshotSha256": "c0d9e30a556379c0abbc8a324b53690889c0f05d1c81c665c8f76bbc44121652",
-        "patchSha256": "149e93ef8970193e62987b598b30fef1e218e77411c22e1f382ec1361ad10431",
-        "effectiveSha256": "92a6e1f37dfd563d4f241d21f09d55f979b879785137a658e4fdbc90896dc6ae"
+        "sourceSkillSha256": "1678ef28c62e5d915fc216f318d629ca48cc213be24e3adad0a56ce25625506e",
+        "effectiveSkillSha256": "ecdf543194a594ef4229a50ab4daab3b1bae4a7dc4f49b51b80e7a4f08b513c6",
+        "snapshotSha256": "0ef800d73d9adc083ce59c8efd1c883e2b2d799f14d96b85db9a0560e9cda4c2",
+        "patchSha256": "507e305beb3fd6d001934449273a71c99d6823200998777fed530b67e337f4e4",
+        "effectiveSha256": "62e0541c622c8b1d749bd406b93fd423d72aaa16c3fbac27481f6e6b037a86d9"
       }
     },
     "better-typography": {
@@ -146,12 +149,12 @@
         "kind": "adopted",
         "repository": "jakubkrehel/skills",
         "path": "skills/better-typography/SKILL.md",
-        "commit": "c0588bb6d654eb725046f0bf9deec338c34891ab",
+        "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/licenses/jakubkrehel--skills.txt",
-          "url": "https://github.com/jakubkrehel/skills/blob/c0588bb6d654eb725046f0bf9deec338c34891ab/LICENSE",
+          "url": "https://github.com/jakubkrehel/skills/blob/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a/LICENSE",
           "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
           "spdx": "MIT",
           "note": "Verified against the pinned current upstream snapshot.",
@@ -162,19 +165,20 @@
       "upstream": {
         "snapshot": "provenance/upstream/better-typography",
         "patch": "provenance/patches/better-typography.patch",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
           "Preserve existing Codex invocation policy and UI metadata.",
           "Preserve established type tokens and the existing ask-only-if-material input-sizing guidance in the updated upstream workflow.",
-          "Make the existing criteria self-contained instead of referring to the uninstalled better-interface router."
+          "Make the existing criteria self-contained instead of referring to the uninstalled better-interface router.",
+          "Keep the self-contained severity list in the new reporting.md; route motion to better-ui because better-motion is not installed."
         ],
-        "sourceSkillSha256": "e60ca6467ba60e68f95ed2d2cfa35f2a850d96ef2a0c0d3fcfcfd9510e51f184",
-        "effectiveSkillSha256": "cde4f6c56c3ef489c151638383a0d7ab40ee3d3bf6349f8413ad541aea3e5cbf",
-        "snapshotSha256": "3560949a26d159c43cfb606e3002fc62f596d80d575d7adc9061ad1b41628037",
-        "patchSha256": "4d636f58a4a694514fc8b80bc14cdfafa3b212acec6446c8a49d1475fe26ec27",
-        "effectiveSha256": "f243c3310b50bd20248ababb9aea1ab1d1b1360c4acd5dfa3ed412cde2e85942"
+        "sourceSkillSha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
+        "effectiveSkillSha256": "d6f3902dd4e6a408c4242235c049818910aa2be056c58eab5480e4d4fb461b2a",
+        "snapshotSha256": "c1148e1654f7193616cdb60c0a91868e8deadb0abfb4576c93aefb8c22a31788",
+        "patchSha256": "2ef744cd9a211e6352dcc0bd306758c813c2a53d70e0c75481aa3977929d4a81",
+        "effectiveSha256": "bf5e3dcdf318a16595ea876d0dd5dc6a01d898e95696848791944a832100d609"
       }
     },
     "better-ui": {
@@ -221,12 +225,12 @@
         "kind": "adopted",
         "repository": "jakubkrehel/skills",
         "path": "skills/better-writing/SKILL.md",
-        "commit": "c0588bb6d654eb725046f0bf9deec338c34891ab",
+        "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/licenses/jakubkrehel--skills.txt",
-          "url": "https://github.com/jakubkrehel/skills/blob/c0588bb6d654eb725046f0bf9deec338c34891ab/LICENSE",
+          "url": "https://github.com/jakubkrehel/skills/blob/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a/LICENSE",
           "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
           "spdx": "MIT",
           "note": "Verified against the pinned current upstream snapshot.",
@@ -237,18 +241,19 @@
       "upstream": {
         "snapshot": "provenance/upstream/better-writing",
         "patch": "provenance/patches/better-writing.patch",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
           "Preserve existing Codex invocation policy and UI metadata.",
-          "Trigger for frontend marketing and landing-page work; preserve the user\u2019s natural-prose, no-eyebrow, and purposeful-additions preferences."
+          "Trigger for frontend marketing and landing-page work; preserve the user\u2019s natural-prose, no-eyebrow, and purposeful-additions preferences.",
+          "Omit the uninstalled better-interface reference from reporting.md."
         ],
-        "sourceSkillSha256": "ef6843cbfcbafa62614b1a6e012c0b1ab6fd33eee0bdd84123cf49fe275c3a31",
-        "effectiveSkillSha256": "db53077abf033a509f2e199d6d9faa030842ca9dbbea86f7586de088bedce78b",
-        "snapshotSha256": "a3d656121657326377f911aeea4aea5a7a86bc3dc286066dd924b7f781588ecc",
-        "patchSha256": "2c9c10b026dc5431bfd3c11bbfa6c915ae74a54ce61919387e90abb58956595c",
-        "effectiveSha256": "d96d5cb93403ae135a9769b2b336f09a498134e1f400289a304661770b0e15ac"
+        "sourceSkillSha256": "1dee72c6b813789811fd17b635b0e9ee398babf33d5a1768c5a3964e86455af1",
+        "effectiveSkillSha256": "0b671eee307b1e4dc18fb21932622166c0365e4eefe9db9dff6c13ec2522f1ba",
+        "snapshotSha256": "0a3e328e9c2cb2991013681f3fd1b836ed216fc75415c6c7c92585597afa6d88",
+        "patchSha256": "00b70f129daebace1dd135a69e664aaf44c554bc89607dee9e52fa81cc24b9e7",
+        "effectiveSha256": "3b57f31c2c843c4bb7a52090131b70ee6bfed9d9b1efc5a4de5bf67aadad1688"
       }
     },
     "birdclaw": {
@@ -306,12 +311,12 @@
         "kind": "adopted",
         "repository": "mattpocock/skills",
         "path": "skills/engineering/codebase-design/SKILL.md",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/upstream/codebase-design/LICENSE",
-          "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/LICENSE",
+          "url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/LICENSE",
           "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
           "spdx": "MIT",
           "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
@@ -321,20 +326,21 @@
       "upstream": {
         "snapshot": "provenance/upstream/codebase-design/skill",
         "patch": "provenance/patches/codebase-design.patch",
-        "checkedAt": "2026-10-11",
-        "status": "refreshed-from-current-main",
+        "checkedAt": "2026-12-22",
+        "status": "latest",
         "localChanges": [
           "Preserved concise architecture/testability trigger and existing Codex metadata.",
           "Preserved project terminology rather than mandating upstream vocabulary.",
           "Retained upstream design alternatives/dependency references; adapted mandatory subagent count to host/task capacity.",
-          "Require equivalent behavior coverage before deleting replaced tests."
+          "Require equivalent behavior coverage before deleting replaced tests.",
+          "Accepted fresh context windows for design subagents."
         ],
         "reconciliation": "Historical upstream base is unknown; compared current source with exact latest upstream and preserved intentional local behavior. No historical baseline invented.",
-        "upstreamHeadAtRefresh": "49dd158d1076134a641b33efb035946536778336",
+        "upstreamHeadAtRefresh": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "preservedInvocationMetadata": true,
-        "snapshotSha256": "60ad64ae6375f45061c6354ef53233cdc9a3246da11d272498a4fd357aba0c54",
-        "patchSha256": "52c3ab58bd536efcf202ea0f6f07600ad0525184988e34da2c01e413f1167572",
-        "effectiveSha256": "5a8fe554c6ea9c458584ae24bdcbf178a8e24d1f08021b50014e710fb81af2f8"
+        "snapshotSha256": "41db1368f0d1f5fc0c15fb9a0318c9ab843bb81564f68060ea0466627bc67f39",
+        "patchSha256": "210175af1f449d7dc2830b2b1219245012c753ef1354922b17923da93c1f0225",
+        "effectiveSha256": "fcaf308ae1db6749d7cb978c53119946fc409349b804002bead0cfbbc4245bde"
       }
     },
     "codex": {
@@ -492,12 +498,12 @@
         "kind": "adopted",
         "repository": "mattpocock/skills",
         "path": "skills/engineering/domain-modeling/SKILL.md",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/upstream/domain-modeling/LICENSE",
-          "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/LICENSE",
+          "url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/LICENSE",
           "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
           "spdx": "MIT",
           "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
@@ -507,19 +513,20 @@
       "upstream": {
         "snapshot": "provenance/upstream/domain-modeling/skill",
         "patch": "provenance/patches/domain-modeling.patch",
-        "checkedAt": "2026-10-11",
-        "status": "refreshed-from-current-main",
+        "checkedAt": "2026-12-22",
+        "status": "latest",
         "localChanges": [
           "Accepted upstream GLOSSARY-FORMAT resource rename and current glossary naming for new projects.",
           "Preserved established CONTEXT.md and other project glossary conventions without renaming or deleting unrelated context sections.",
-          "Preserved existing Codex invocation metadata."
+          "Preserved existing Codex invocation metadata.",
+          "Accepted bolded glossary cross-references; retained the ADR status field and did not adopt deleting superseded ADRs."
         ],
         "reconciliation": "Historical upstream base is unknown; compared current source with exact latest upstream and preserved intentional local behavior. No historical baseline invented.",
-        "upstreamHeadAtRefresh": "49dd158d1076134a641b33efb035946536778336",
+        "upstreamHeadAtRefresh": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "preservedInvocationMetadata": true,
-        "snapshotSha256": "770a68ed2f49bb8237bf92e79b524ce669cdeff84400dbb7d4a5298bde1b951d",
-        "patchSha256": "95496c045d49e45baaf5fb1db43e7ede02bc8d970d012fb11aa7e4518db49c7c",
-        "effectiveSha256": "7912d809945d9c62a3d92c7e8283b767b9b810787f0b93776f7db749299af432"
+        "snapshotSha256": "af65777c7ecb96ce0525838ce3bc1200889317677474700f949fcbb7c0518239",
+        "patchSha256": "78240348e8d9810f1ca4b7dd6c0e00af095aed0db3adf3652f7ec6f8da4f975c",
+        "effectiveSha256": "0d60f8aaad504635510768abef2d89c53cc100e7056a265663889317887b4519"
       }
     },
     "eli5": {
@@ -536,12 +543,12 @@
         "kind": "adopted",
         "repository": "emilkowalski/skills",
         "path": "skills/emil-design-eng/SKILL.md",
-        "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/licenses/emilkowalski--skills.txt",
-          "url": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/LICENSE",
+          "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/LICENSE",
           "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
           "spdx": "MIT",
           "note": "Verified against the pinned upstream commit.",
@@ -552,14 +559,15 @@
       "upstream": {
         "snapshot": "provenance/upstream/emil-design-eng",
         "patch": "provenance/patches/emil-design-eng.patch",
-        "checkedAt": "2026-10-19",
-        "status": "added",
+        "checkedAt": "2026-12-22",
+        "status": "latest",
         "localChanges": [
-          "Package the upstream MIT notice alongside the effective skill; upstream skill content and invocation policy are unchanged."
+          "Package the upstream MIT notice alongside the effective skill; invocation policy is unchanged.",
+          "Remove links to the uninstalled choreograph skill."
         ],
-        "snapshotSha256": "69595c23b97afd8d02203301a255174216a4dc821e1316edade9b50a2085049d",
-        "patchSha256": "cbd6bee13fbe0b573d6e7916dacb32c40f473e14183f8f75c2152224e5d90800",
-        "effectiveSha256": "e5198bdf835948008dca36f1cbd8e202a0c56a559c2670d82c3f547aff41a521"
+        "snapshotSha256": "5ea7e6e5ab2c9f254faf21a9cd6a906eb3c7d4e386ff157063875bf42a4661a5",
+        "patchSha256": "c45aa3ddd83648b8b32436563c9dffb036f2ce9223697c7108af27666ef14dd4",
+        "effectiveSha256": "fd371471a05230aeb03eef323d1605aaedc843020d61743948463332d9012dc2"
       }
     },
     "eval-skills": {
@@ -636,12 +644,12 @@
         "kind": "adopted",
         "repository": "vojtaholik/good-css",
         "path": "skills/good-css/SKILL.md",
-        "commit": "92d436ba1937d1b1407c47e35abb3e199eaace2e",
+        "commit": "ed4362f1c371c7b45c10d1007f5dbd8610df5323",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/upstream/good-css/LICENSE",
-          "url": "https://github.com/vojtaholik/good-css/blob/92d436ba1937d1b1407c47e35abb3e199eaace2e/LICENSE",
+          "url": "https://github.com/vojtaholik/good-css/blob/ed4362f1c371c7b45c10d1007f5dbd8610df5323/LICENSE",
           "sha256": "dcdeb88707627233bbc76f69febd77ef78a665424a0e0194b3416a473d33cede",
           "spdx": "MIT",
           "note": "License retrieved at recorded upstream commit"
@@ -650,8 +658,8 @@
       "upstream": {
         "snapshot": "provenance/upstream/good-css/skill",
         "patch": "provenance/patches/good-css.patch",
-        "checkedAt": "2026-10-11",
-        "status": "adopted-and-updated",
+        "checkedAt": "2026-12-22",
+        "status": "latest",
         "localChanges": [
           "Imported the unmanaged installation after verifying it exactly matched upstream commit 0790858e7ea466c49996ba01960565f7c89b6d82; no local edits needed preservation.",
           "Updated to live upstream, including Tailwind 4.2 guidance, layout clarification and RTL carousel correction.",
@@ -660,9 +668,9 @@
           "Remove retired motion-skill references; keep remaining workflow and invocation policy."
         ],
         "previousInstalledCommit": "0790858e7ea466c49996ba01960565f7c89b6d82",
-        "snapshotSha256": "2da551836624d028ced37036a914310cc2e6994536c6713cbc3574c8b5224842",
-        "patchSha256": "ea10a3b449d122da0b49d274d1ba218791de75ac49baa9f0b7a6295568aa6aad",
-        "effectiveSha256": "1f1e0de012b41e28925606bab55078c48b3ef2dbce3519a55c23b6ca2af45c44"
+        "snapshotSha256": "358a6c39bf0180b539e42d85d218258f2d19b88edfc42f6439696870a7aaa7c5",
+        "patchSha256": "000d4a40c72fbb4a901f4e1a754acced6fbf39da38c42a6af5f598441e79d300",
+        "effectiveSha256": "fd5d2400b3e3ea5f28369e6349a6827399f874b05c40981d5f8d269227da786b"
       }
     },
     "grill-me": {
@@ -741,12 +749,12 @@
         "kind": "adopted",
         "repository": "mattpocock/skills",
         "path": "skills/productivity/grilling/SKILL.md",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/upstream/grilling/LICENSE",
-          "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/LICENSE",
+          "url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/LICENSE",
           "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
           "spdx": "MIT",
           "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
@@ -756,19 +764,20 @@
       "upstream": {
         "snapshot": "provenance/upstream/grilling/skill",
         "patch": "provenance/patches/grilling.patch",
-        "checkedAt": "2026-10-11",
-        "status": "refreshed-from-current-main",
+        "checkedAt": "2026-12-22",
+        "status": "latest",
         "localChanges": [
           "Accepted upstream instruction to word yes/no questions so yes accepts the recommended answer.",
           "Preserved optional, useful parallel research instead of mandatory delegation for every fact.",
-          "Preserved existing invocation metadata and opt-in interviewing behavior."
+          "Preserved existing invocation metadata and opt-in interviewing behavior.",
+          "Accepted upstream changes to hold questions while sub-agents explore, use fresh context windows, and require every fact looked up."
         ],
         "reconciliation": "Historical upstream base is unknown; compared current source with exact latest upstream and preserved intentional local behavior. No historical baseline invented.",
-        "upstreamHeadAtRefresh": "49dd158d1076134a641b33efb035946536778336",
+        "upstreamHeadAtRefresh": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "preservedInvocationMetadata": true,
-        "snapshotSha256": "a29c45dce6f674e301e2f90cf874b6d1c97057fd20c0ab3624908a0714077914",
-        "patchSha256": "1e757e66adc0df0de9cb93f2ee1c72af911cf69b47859f631c57d3aa3a39717a",
-        "effectiveSha256": "1a0e62221d6a50df9c6f804f5eb01a9643eca4da17a02feadff408b8468ce2cf"
+        "snapshotSha256": "d09aa204c047ebd96d9bab7b11db777edce98c5904aa245c17643af7ad5cb128",
+        "patchSha256": "d018f7fd7de1abf2e8a3367af35a60db07b759b1c28f32871dc90d1071fee792",
+        "effectiveSha256": "f8da0a839db5d6ad279faa638a0d21522e5611d72b0776075a0ec011a24b0d68"
       }
     },
     "impeccable": {
@@ -812,12 +821,12 @@
         "kind": "adopted",
         "repository": "mattpocock/skills",
         "path": "skills/engineering/implement/SKILL.md",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/upstream/implement/LICENSE",
-          "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/LICENSE",
+          "url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/LICENSE",
           "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
           "spdx": "MIT",
           "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
@@ -827,20 +836,21 @@
       "upstream": {
         "snapshot": "provenance/upstream/implement/skill",
         "patch": "provenance/patches/implement.patch",
-        "checkedAt": "2026-10-11",
-        "status": "refreshed-from-current-main",
+        "checkedAt": "2026-12-22",
+        "status": "latest",
         "localChanges": [
           "Accepted upstream ticket lookup/title step.",
           "Preserved local proportional verification, established interfaces, requested Git workflow and explicit-only policy.",
           "Removed dependency on deleted tdd; kept test-first as a conditional inline mode.",
-          "Kept self-review without importing upstream\u2019s separate code-review skill or unconditional commit."
+          "Kept self-review without importing upstream\u2019s separate code-review skill or unconditional commit.",
+          "Accepted fetching a ticket\u2019s spec along with the ticket."
         ],
         "reconciliation": "Historical upstream base is unknown; compared current source with exact latest upstream and preserved intentional local behavior. No historical baseline invented.",
-        "upstreamHeadAtRefresh": "49dd158d1076134a641b33efb035946536778336",
+        "upstreamHeadAtRefresh": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "preservedInvocationMetadata": true,
-        "snapshotSha256": "c6948a658e04d944aec42dcb135dd4fcabe894f48cbf527fa6f1f662b67b31e9",
-        "patchSha256": "44f8672f64003439818f45e418d36d81d509701940c34f43c690651c1ec536e6",
-        "effectiveSha256": "c94b93d56e284c70e20783ee54e9a9784e2e2383b7fe650c060a13c561b24431"
+        "snapshotSha256": "fc493800cb31169e58a79ad1fd22740403c59d253b91d0e5cc1761956aec614f",
+        "patchSha256": "e37b417c94366dbb3c86525d5f71c339438c2f3a3f7df29fabb161d3745777cf",
+        "effectiveSha256": "325325c6a77a335fea7af16eb9d1b38ff811e2f2fcd0cd54d138e006555ac204"
       }
     },
     "improve-codebase-architecture": {
@@ -849,12 +859,12 @@
         "kind": "adopted",
         "repository": "mattpocock/skills",
         "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/upstream/improve-codebase-architecture/LICENSE",
-          "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/LICENSE",
+          "url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/LICENSE",
           "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
           "spdx": "MIT",
           "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
@@ -864,21 +874,22 @@
       "upstream": {
         "snapshot": "provenance/upstream/improve-codebase-architecture/skill",
         "patch": "provenance/patches/improve-codebase-architecture.patch",
-        "checkedAt": "2026-10-11",
-        "status": "refreshed-from-current-main",
+        "checkedAt": "2026-12-22",
+        "status": "latest",
         "localChanges": [
           "Preserved narrow explicit exploration trigger and existing Codex explicit-only metadata.",
           "Accepted current upstream glossary/report wording while respecting existing project glossary paths and vocabulary.",
           "Replaced host-specific Skill tool calls with direct installed references, including the real DESIGN-IT-TWICE.md resource.",
           "Preserved authorized scope/autonomy: selected candidates and implementation requests do not require repeating the selection/interview flow.",
-          "Made delegation conditional on useful independent work and host support."
+          "Made delegation conditional on useful independent work and host support.",
+          "Accepted fresh context windows for delegated exploration."
         ],
         "reconciliation": "Historical upstream base is unknown; compared current source with exact latest upstream and preserved intentional local behavior. No historical baseline invented.",
-        "upstreamHeadAtRefresh": "49dd158d1076134a641b33efb035946536778336",
+        "upstreamHeadAtRefresh": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "preservedInvocationMetadata": true,
-        "snapshotSha256": "c769630e621db0d26e4f1d4e5510c8c90f62b48b7367507959c7af2c6ee51a38",
-        "patchSha256": "4134e295e89cbcb8776d1d9d5be3151f94dea96b952c2b59f397ccce41038920",
-        "effectiveSha256": "b77210ab8c52375591bae07ec58c4bfab649eb051c425864abd833b30bc8d05c"
+        "snapshotSha256": "2dc9338d132f9a24d3c5a63220ee381073bafc35130ab880b4f3d3923a80f075",
+        "patchSha256": "40100dd1ddcfbae4d3da737b6cf5fd78e0c25cb225ea719d919311e5da3d7591",
+        "effectiveSha256": "b744017f13e042a7c1a2b0102da4e3c8d7659729178d25ec679d41301407abc8"
       }
     },
     "improve-ui": {
@@ -1013,12 +1024,12 @@
         "kind": "adopted",
         "repository": "emilkowalski/skills",
         "path": "skills/prototype/SKILL.md",
-        "commit": "e8a175de22ae1e49370fc144c1f3bb9aeedf988d",
+        "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/licenses/emilkowalski--skills.txt",
-          "url": "https://github.com/emilkowalski/skills/blob/e8a175de22ae1e49370fc144c1f3bb9aeedf988d/LICENSE",
+          "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/LICENSE",
           "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
           "spdx": "MIT",
           "note": "Verified against the pinned current upstream snapshot.",
@@ -1029,7 +1040,7 @@
       "upstream": {
         "snapshot": "provenance/upstream/prototype",
         "patch": "provenance/patches/prototype.patch",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
@@ -1037,11 +1048,11 @@
           "Keep direct workflow and installed component-system reuse instead of an unavailable pick-ui-library dependency.",
           "Remove retired motion-skill references; keep remaining workflow and invocation policy."
         ],
-        "sourceSkillSha256": "bba39c955eb1871c5a02733976ceec5d0324198e0812e667604756489c89f7b9",
-        "effectiveSkillSha256": "1273bee89cd693be82501efc7516f8e5d608f89706678b368c5d31ff8594453d",
-        "snapshotSha256": "95b4cf9da09c389ae769fe8a47b0c400721ec33cfaf398fdbeab88ba692ab80c",
-        "patchSha256": "63e944ed61761058a2b51548bad0fbc920b32cce850d776243dfe7f5c3786811",
-        "effectiveSha256": "11c098c315fd3d45b7e3233fd19aa50177bc52e9e430b8f1162e67616c2bb357"
+        "sourceSkillSha256": "2b70c6a84f7dea0edee9be47987684437ebc7aa7d999c0b889b146318bd549b4",
+        "effectiveSkillSha256": "18521c74f1fba0d8f831918748cb0cd646e9d96f62485d2756aa2ff22dd06392",
+        "snapshotSha256": "8a0114eb1d8619db928c9c73e138ff65d9afa88b8a4bc48082ff5507590fe4f0",
+        "patchSha256": "0a357affeef9269d235c72cba84b79b8e3a5b79d93aa08ba9a8f3716f410f2e1",
+        "effectiveSha256": "fd59fafd5af0e550fca8addce72eb56ff25b4930fe78613cdf58a2a3bf9c80b0"
       }
     },
     "research": {
@@ -1050,12 +1061,12 @@
         "kind": "adopted",
         "repository": "mattpocock/skills",
         "path": "skills/engineering/research/SKILL.md",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/upstream/research/LICENSE",
-          "url": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/LICENSE",
+          "url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/LICENSE",
           "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
           "spdx": "MIT",
           "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
@@ -1065,18 +1076,19 @@
       "upstream": {
         "snapshot": "provenance/upstream/research/skill",
         "patch": "provenance/patches/research.patch",
-        "checkedAt": "2026-10-11",
-        "status": "refreshed-from-current-main",
+        "checkedAt": "2026-12-22",
+        "status": "latest",
         "localChanges": [
           "Preserved concise primary-source trigger and conditional delegation.",
-          "Accepted current upstream source wording; preserved existing Codex metadata."
+          "Accepted current upstream source wording; preserved existing Codex metadata.",
+          "Accepted fresh context windows for delegated research."
         ],
         "reconciliation": "Historical upstream base is unknown; compared current source with exact latest upstream and preserved intentional local behavior. No historical baseline invented.",
-        "upstreamHeadAtRefresh": "49dd158d1076134a641b33efb035946536778336",
+        "upstreamHeadAtRefresh": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "preservedInvocationMetadata": true,
-        "snapshotSha256": "589eb909e23e4b09f42a4433a093a524c99e3baf45a631f52b251644c51e2c7f",
-        "patchSha256": "db18bf4fb8d9f3b625dcdb7a629953318b0741fbebb8117aba973a0660d35af1",
-        "effectiveSha256": "2722d907bcfa7f750ef929700215220cb7e582cfaf91a2c9f997e33940bc0880"
+        "snapshotSha256": "78acedfbb69473b28f365c0b9c54d95fb69a4f0f4ddcf015c40ac366472300b3",
+        "patchSha256": "d4479f89711125466699b14de363b36eaf3539d59e099071067eca60d1f16f2a",
+        "effectiveSha256": "13a0220d48533a8ecce618c1e00083ac39f80d33d8e026f05a24c1f5c127c417"
       }
     },
     "retro": {
@@ -1121,12 +1133,12 @@
         "kind": "adopted",
         "repository": "shadcn/ui",
         "path": "skills/shadcn/SKILL.md",
-        "commit": "daaf156ee00ed91cc7e6bdd937c1b4973152d141",
+        "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/licenses/shadcn--ui.txt",
-          "url": "https://github.com/shadcn/ui/blob/daaf156ee00ed91cc7e6bdd937c1b4973152d141/LICENSE.md",
+          "url": "https://github.com/shadcn/ui/blob/b37b8de86abf8da35698ac8a0249118959330ed6/LICENSE.md",
           "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
           "spdx": "MIT",
           "note": "Verified against the pinned current upstream snapshot.",
@@ -1137,17 +1149,17 @@
       "upstream": {
         "snapshot": "provenance/upstream/shadcn",
         "patch": "provenance/patches/shadcn.patch",
-        "checkedAt": "2026-10-19",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
           "Retain targeted docs reads, configured-registry inference, and existing authorization semantics for overwrites."
         ],
-        "sourceSkillSha256": "93951e5e83f616a3e046491c00d770bd54c0a64164706cd1191822a233d27592",
-        "effectiveSkillSha256": "a769253b44bf20e18fdb9dc079e90abd23c2fc158d15220001583e69b190932b",
-        "snapshotSha256": "a2e6c1f2a1c26a342c9f4dc8167baa09630933383fd4bf64b431e9e48e73a918",
-        "patchSha256": "1e542524deeb9814d809a8f21a4036e5caabbc1e91579e75c81a4807b1ae02ab",
-        "effectiveSha256": "718316fbb88b062417a137a86d357bbae013fcaa42de908e1d596b94197a899e"
+        "sourceSkillSha256": "d14f1e8deb946bce9f139aaca6554b63eb245faa71f86b2072c189ba35ab3944",
+        "effectiveSkillSha256": "6bd8ca99e6c014bc2fb32cb52c5b806ab3aa67a8a38784d22a0779631d3d3972",
+        "snapshotSha256": "795611ffc818de2b25b2ac2cc30dfc822f5563aa8dd4bbef44a3527f89426f78",
+        "patchSha256": "8bc3b885161996a00af7bd0f95f29ae8b659a26eaf8b106be421108c6361d9cf",
+        "effectiveSha256": "37d078004d5c27bb407311cfb703069f6a8711b2cf3986d6730ee9a201f8f5fd"
       }
     },
     "show-me": {
@@ -1281,7 +1293,7 @@
         "kind": "adopted",
         "repository": "vercel-labs/agent-skills",
         "path": "skills/vercel-optimize/SKILL.md",
-        "commit": "063bee94c3f4df8453406c830b0a7df0f2860278",
+        "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "unresolved",
@@ -1295,16 +1307,16 @@
       "upstream": {
         "snapshot": "provenance/upstream/vercel-optimize",
         "patch": "provenance/patches/vercel-optimize.patch",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description."
         ],
         "sourceSkillSha256": "95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
         "effectiveSkillSha256": "cce72e9c8808ee778208ca94e259bb00926af328e136443a4133d23d017e9dc0",
-        "snapshotSha256": "3a6d45f2f96bc3cb653d9d655d115558b67722d4760185214cac513c4f2eaf32",
+        "snapshotSha256": "55c293c57b88743c140cb09c52a7f28ddbbd31ab1c3589d9355bda5c255c2f2f",
         "patchSha256": "fef8e8e7d5a7e31f34094e1c2cca7ac8b4c6ec54cc1a225e6871923dfe6a051a",
-        "effectiveSha256": "961b83382c4fe0ff143c54ef2eeb17222a092c8d55c210942daebb4b2836cb8b"
+        "effectiveSha256": "f755efe62432cd05407700bdc8c290e6a85da8d9e51bc34110fccac07a520fc9"
       }
     },
     "vercel-react-best-practices": {
@@ -1313,13 +1325,13 @@
         "kind": "adopted",
         "repository": "vercel-labs/agent-skills",
         "path": "skills/react-best-practices/SKILL.md",
-        "commit": "063bee94c3f4df8453406c830b0a7df0f2860278",
+        "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "declared",
           "spdx": "MIT",
           "sourcePath": "skills/react-best-practices/SKILL.md",
-          "url": "https://github.com/vercel-labs/agent-skills/blob/063bee94c3f4df8453406c830b0a7df0f2860278/skills/react-best-practices/SKILL.md",
+          "url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md",
           "note": "MIT declared in skill frontmatter; no license text was found for the skill subtree or repository root."
         }
       },
@@ -1327,17 +1339,17 @@
       "upstream": {
         "snapshot": "provenance/upstream/vercel-react-best-practices",
         "patch": "provenance/patches/vercel-react-best-practices.patch",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
           "Fix three upstream cross-reference paths in the compiled guide to point into rules/."
         ],
-        "sourceSkillSha256": "71ed7794962fa6e803ee83030517b5b93a9f70fbfeb431ec4535c5480a8d8355",
-        "effectiveSkillSha256": "6599705ca58ea91e108d61f9357e8b8d1984a469b9d0f90c87c34f0b24632412",
-        "snapshotSha256": "266961186a263d7a64eb0b6b0495d5f6bb4f01b8c528904e0610719ef790a3d6",
-        "patchSha256": "8d08c5d826dad12e045beba34ffd75c4e5a17b906a6b1e20b6630d50523cb029",
-        "effectiveSha256": "08f868e125869427441175d51e15ffd1a6b5c001b055b9f9d03055f73c38476c"
+        "sourceSkillSha256": "0d00155e1626c715a89a7d006f46b388df2bbe955cf46f67ca05dce49babeec5",
+        "effectiveSkillSha256": "d4ec01015f20fc4a7a44bbaa7c5fcb316c70421194afe5cbb04ac7318df8db64",
+        "snapshotSha256": "545ad48a1a1a81ee2415a85799451ceb7b49357009d632e4f54f81decafcc22c",
+        "patchSha256": "0e61acce6fe5993cc3be05e1a1b5f5d9981f64368e04932436cd2d4d0650c86c",
+        "effectiveSha256": "a29d488a391e8da09bb9614667862cb080127474bd52ab509e2523b522b94834"
       }
     },
     "web-perf": {
@@ -1451,12 +1463,12 @@
         "kind": "adopted",
         "repository": "openclaw/openclaw",
         "path": "skills/xurl/SKILL.md",
-        "commit": "35b6b308f6cb8d9e37ce56a707a6eeba062ca731",
+        "commit": "8ee9d89fed53fab1c6a13481cec4621e03866eaa",
         "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
         "license": {
           "status": "retrieved",
           "file": "provenance/licenses/openclaw--openclaw.txt",
-          "url": "https://github.com/openclaw/openclaw/blob/35b6b308f6cb8d9e37ce56a707a6eeba062ca731/LICENSE",
+          "url": "https://github.com/openclaw/openclaw/blob/8ee9d89fed53fab1c6a13481cec4621e03866eaa/LICENSE",
           "sha256": "9efd316ecf1c4c60f6fd5d26433142fff2b6794d7d328e9bc6179b29bf9c82a4",
           "spdx": "MIT",
           "note": "Verified against the pinned current upstream snapshot.",
@@ -1467,17 +1479,18 @@
       "upstream": {
         "snapshot": "provenance/upstream/xurl",
         "patch": "provenance/patches/xurl.patch",
-        "checkedAt": "2026-10-11",
+        "checkedAt": "2026-12-22",
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
-          "Retain x-data read precedence, paid-fallback conditions, bird-first authorized posts, and existing secret-safety guards."
+          "Retain x-data read precedence, paid-fallback conditions, bird-first authorized posts, and existing secret-safety guards.",
+          "Accepted local-prompt credential entry and waiting for successful video processing before posting."
         ],
-        "sourceSkillSha256": "0e5e736c382f0943e2c4ab974b593fe5b0b0a6ff7471f56f7ef9db69c19025f6",
-        "effectiveSkillSha256": "15383dce8b0b1827b1f09ee7d740d864885b13ca7476e48922e6dac56b881f8e",
-        "snapshotSha256": "6b7e4aa694a4bc92c91e37ef70e577fcf8aebacbc380090a5586f10a1cad39e4",
-        "patchSha256": "b800dc2daea4a84c7b832ba8d0ec26a8d0bb86b51d0e825e073c1ebdf864e895",
-        "effectiveSha256": "19b96e00e9005aa55a8918bf725d789ee4523ec7dbca4dc03656eda5f8e52a74"
+        "sourceSkillSha256": "87d496e3695f54c48140ab6aabd272db92664cc3a1a0e051f274a5957fe8cd12",
+        "effectiveSkillSha256": "46b1bcd8927d2284a38e44dadf31367e55df400e8ff0920d55adc198c907ff76",
+        "snapshotSha256": "739310d37529c5dc043eeb897c300f6ef3b7d55aadb644f3383b157e2354773b",
+        "patchSha256": "ee1ec8e18ce03cc03ee9fb7cbcf9b96e088852f1590f208d849dbb9a515a46eb",
+        "effectiveSha256": "e50e5376d2d358b56e89373d4227eac3dc2cc43dd4aeb51ed72efe67952c8b1c"
       }
     }
   },

@@ -12,15 +12,15 @@ index cd94075..a952d31 100644
  - Tests assert on observable outcomes through the interface, not internal state.
  - Tests should survive internal refactors, since they describe behaviour, not implementation. If a test has to change when the implementation changes, it's testing past the interface.
 diff --git a/DESIGN-IT-TWICE.md b/DESIGN-IT-TWICE.md
-index d099013..23221de 100644
+index aebdc9f..57510dc 100644
 --- a/DESIGN-IT-TWICE.md
 +++ b/DESIGN-IT-TWICE.md
 @@ -18,7 +18,7 @@ Show this to the user, then immediately proceed to Step 2. The user reads and th
  
  ### 2. Spawn sub-agents
  
--Spawn 3+ sub-agents in parallel. Each must produce a **radically different** interface for the deepened module.
-+Use independent subagents for meaningfully different alternatives when the host supports them and parallel work helps. Otherwise compare the alternatives directly. Choose the number to fit the design space; each proposal should explore a distinct interface.
+-Spawn 3+ sub-agents in parallel, each with a fresh context window. Each must produce a **radically different** interface for the deepened module.
++Use independent subagents, each with a fresh context window, for meaningfully different alternatives when the host supports them and parallel work helps. Otherwise compare the alternatives directly. Choose the number to fit the design space; each proposal should explore a distinct interface.
  
  Prompt each sub-agent with a separate technical brief (file paths, coupling details, dependency category from [DEEPENING.md](DEEPENING.md), what sits behind the seam). The brief is independent of the user-facing problem-space explanation in Step 1. Give each agent a different design constraint:
  

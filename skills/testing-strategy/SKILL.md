@@ -20,7 +20,7 @@ Choose the least costly checks that exercise the behavior and the boundaries whe
 
 Critical behavior may warrant complementary checks at several layers. Low-risk edits do not automatically need new tests or a build. Runtime input, configuration, protocol, and schema checks remain useful when they enforce a real contract beyond static guarantees.
 
-Keep the relevant failure path real. Prefer real internal collaborators; replace dependencies only when doing so preserves what the check needs to prove. Mocking a boundary does not verify its integration. Wire fixtures through the relevant production path and inputs.
+Keep the relevant failure path real. Prefer real internal collaborators; replace dependencies only when doing so preserves what the check needs to prove. Mocking a boundary does not verify its integration. Base a substitute's behavior on an independent source, such as a recorded response, the dependency's documentation or types, or a contract test, so it never returns, raises, or writes something the real dependency would not. Wire fixtures through the relevant production path and inputs.
 
 ## Write tests that can catch the defect
 
@@ -28,7 +28,7 @@ When TDD is requested or useful, work in vertical slices: one failing behavior t
 
 Derive expected results from requirements, worked examples, or a known-good reference. For regressions, confirm the check fails for the original bug and passes after the fix, including when the test was written after the fix. Verify that the failing run exercised the faulty path and failed for the expected reason; preserve unrelated work when reproducing it.
 
-Assert observable behavior through stable interfaces. Check exact values when contractual; avoid assertions that copy implementation values, freeze incidental structure, or merely count calls to mocked internals. Use the smallest fixture that exposes the behavior. For a boundary test, control the relevant bounds in the fixture and probe both sides; keep other tests comfortably away from tunable thresholds. Preserve checks of configured values when those values are themselves contractual. For normalization or deduplication, check the resulting values, not just collection size.
+Assert observable behavior through stable interfaces. Check exact values when contractual; avoid assertions that copy implementation values, freeze incidental structure, or merely count calls to mocked internals. Do not match class names, styles, or copy as strings unless they are contractual; check appearance in the rendered result. Use the smallest fixture that exposes the behavior. For a boundary test, control the relevant bounds in the fixture and probe both sides; keep other tests comfortably away from tunable thresholds. Preserve checks of configured values when those values are themselves contractual. For normalization or deduplication, check the resulting values, not just collection size.
 
 Control configuration, time, randomness, and other variables irrelevant to the claim. Compare alternatives under equivalent conditions. For stochastic claims, use representative seeds or repeated runs with justified distribution bounds; one lucky sample cannot establish reliability. Keep invariant assertions exact. Do not widen margins merely to obtain a pass.
 
