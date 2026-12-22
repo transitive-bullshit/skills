@@ -1,21 +1,29 @@
 diff --git a/SKILL.md b/SKILL.md
-index 24a5662..8279d42 100644
+index bf93aa7..bcc3665 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,6 +1,6 @@
  ---
  name: better-colors
--description: Helps you build and check a color system for your project. It generates palettes, names semantic tokens, converts between formats and measures contrast.
+-description: Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.
 +description: "Build or review UI color palettes, tokens, themes, and contrast. Use for color-system work."
  ---
  
  # Colors
-@@ -81,7 +81,7 @@ The space is a look, not a correctness setting. Default to `in oklab`, and reach
+diff --git a/reporting.md b/reporting.md
+index 4a09ce6..a983e5b 100644
+--- a/reporting.md
++++ b/reporting.md
+@@ -1,10 +1,10 @@
+ # Reporting
+ 
+-The severity ladder and format for a standalone review. `better-interface` replaces both when it orchestrates.
++The severity ladder and format for a standalone review.
  
  **Severity.** `HIGH` makes content unreadable or assigns a misleading semantic color. `MEDIUM` is a noticeable theme, token or gamut failure. `LOW` is isolated polish.
  
 -Three symptoms are `HIGH` on sight whatever the surface, matching `better-interface`'s escalation triggers. They are body or control text whose rendered pair fails its required ratio, state or meaning carried by color alone and a semantic color used against its meaning.
 +Three symptoms are `HIGH` on sight whatever the surface. They are body or control text whose rendered pair fails its required ratio, state or meaning carried by color alone and a semantic color used against its meaning.
  
- **Verification.** Without a browser: token values, the gamut of every declared color, both theme blocks present and contrast computed from the declared token pair. With one: the background actually rendered behind the text, including opacity and any image beneath it, measured in both light and dark. Report every check you could not run as `Not verified`.
+ **Format.** Group findings under the principle each violates, ordered by severity, one row per root cause listing every location it appears in:
  

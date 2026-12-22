@@ -1,16 +1,16 @@
 diff --git a/SKILL.md b/SKILL.md
-index 55ad48e..dc9041b 100644
+index f0f70d3..b1b4185 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,6 +1,6 @@
  ---
  name: better-writing
--description: Writes and reviews your interface copy, from labels and errors to empty states and confirmations, so it matches your product's voice and tells people what to do next.
+-description: Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next.
 +description: Write or review product copy, including when building frontend marketing pages and landing pages.
  ---
  
  # Writing
-@@ -11,6 +11,12 @@ A deliberate brand voice is not a defect. Raise a departure from plain language
+@@ -13,6 +13,12 @@ A deliberate brand voice is not a defect. Raise a departure from plain language
  
  How copy renders, including `text-transform`, truncation and smart punctuation, belongs to `better-typography`. Error markup, announcements and the attributes that carry accessible names belong to `better-accessibility`. Room for translated strings belongs to `better-layout`.
  
@@ -23,3 +23,15 @@ index 55ad48e..dc9041b 100644
  ## Inventory the existing strings first
  
  Before writing or reviewing, find where the copy lives and read the copy around the change:
+diff --git a/reporting.md b/reporting.md
+index ed14131..a28f971 100644
+--- a/reporting.md
++++ b/reporting.md
+@@ -1,6 +1,6 @@
+ # Reporting
+ 
+-The severity ladder and format for a standalone review. `better-interface` replaces both when it orchestrates.
++The severity ladder and format for a standalone review.
+ 
+ **Severity.** `HIGH` misleads the user or hides how to recover from an error. An error that names no way to recover is always `HIGH`, as is a destructive action with neither confirmation nor undo. `MEDIUM` makes copy harder to act on or to translate, or breaks voice, terminology or capitalization consistency. `LOW` is isolated wording polish.
+ 

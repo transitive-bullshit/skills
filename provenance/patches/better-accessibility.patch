@@ -1,21 +1,58 @@
 diff --git a/SKILL.md b/SKILL.md
-index 799e521..92ed7b4 100644
+index 3197a11..e61a0eb 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,6 +1,6 @@
  ---
  name: better-accessibility
--description: Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom in your project against WCAG 2.2.
+-description: Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.
 +description: "Implement or review accessible UI semantics, keyboard behavior, focus, and motion preferences. Use for accessibility work."
  ---
  
  # Accessibility
-@@ -126,7 +126,7 @@ Text must survive 200% resize (1.4.4), and the page must reflow at 320px width w
+@@ -9,7 +9,7 @@ This skill reviews and fixes semantics, keyboard and focus behavior, accessible
  
- ## Reporting
+ Reviewing means two walks. Keyboard-only, where every flow completes without a mouse. Then screen-reader, where every control announces a name, a role and its state. When unsure, take the platform default over a custom rebuild, and remove ARIA rather than add it.
+ 
+-Contrast measurement and color fixes belong to `better-colors`. Text sizing, iOS input zoom and language metadata belong to `better-typography`. Spacing between targets and spatial RTL belong to `better-layout`. Label and error wording belong to `better-writing`. Animation recipes belong to `better-motion`. Hover styling and scroll containment belong to `better-ui`.
++Contrast measurement and color fixes belong to `better-colors`. Text sizing, iOS input zoom and language metadata belong to `better-typography`. Spacing between targets and spatial RTL belong to `better-layout`. Label and error wording belong to `better-writing`. Animation recipes, hover styling and scroll containment belong to `better-ui`.
+ 
+ ## Criteria, not conventions
+ 
+@@ -81,7 +81,7 @@ Inactive controls and logos are exempt. Use `better-colors` to measure the rende
+ 
+ ## Honor prefers-reduced-motion
+ 
+-Wrap movement, scale and blur in `@media (prefers-reduced-motion: no-preference)` so they are opt-in. Opacity fades, loading spinners, instant state changes and a brief press scale stay outside it. Under reduced motion, kill parallax and autoplay entirely. The fallback recipe is `better-motion`'s. See [motion-and-zoom.md](motion-and-zoom.md).
++Wrap movement, scale and blur in `@media (prefers-reduced-motion: no-preference)` so they are opt-in. Opacity fades, loading spinners, instant state changes and a brief press scale stay outside it. Under reduced motion, kill parallax and autoplay entirely. The fallback recipe is `better-ui`'s. See [motion-and-zoom.md](motion-and-zoom.md).
+ 
+ ## Nothing the user needs runs on a timer
+ 
+diff --git a/motion-and-zoom.md b/motion-and-zoom.md
+index 8b21940..410963d 100644
+--- a/motion-and-zoom.md
++++ b/motion-and-zoom.md
+@@ -4,7 +4,7 @@
+ 
+ ## prefers-reduced-motion
+ 
+-Wrap animations in `@media (prefers-reduced-motion: no-preference)`, so users who asked for reduced motion get the static version without an override per animation. The fallback recipe is `better-motion`'s.
++Wrap animations in `@media (prefers-reduced-motion: no-preference)`, so users who asked for reduced motion get the static version without an override per animation. The fallback recipe is `better-ui`'s.
+ 
+ ### What to gate vs keep
+ 
+diff --git a/reporting.md b/reporting.md
+index 46d221b..a93b0a5 100644
+--- a/reporting.md
++++ b/reporting.md
+@@ -1,8 +1,8 @@
+ # Reporting
+ 
+-The severity ladder and format for a standalone review. `better-interface` replaces both when it orchestrates.
++The severity ladder and format for a standalone review.
  
 -**Severity.** `HIGH` prevents a task, hides content from assistive technology or creates a systemic failure. `MEDIUM` makes an interaction meaningfully harder. `LOW` is isolated polish. This domain's share of `better-interface`'s escalation triggers is `HIGH` on sight. That is a missing accessible name, a missing focus indicator and a pointer path with no keyboard path. It is also motion ignoring reduced motion, loss at 320px or 200% and meaning carried by color alone.
 +**Severity.** `HIGH` prevents a task, hides content from assistive technology or creates a systemic failure. `MEDIUM` makes an interaction meaningfully harder. `LOW` is isolated polish. The following accessibility failures are `HIGH`: a missing accessible name, a missing focus indicator and a pointer path with no keyboard path. It is also motion ignoring reduced motion, loss at 320px or 200% and meaning carried by color alone.
  
- **Verification.** Without a browser: accessible names on every interactive element, keyboard handlers on non-native controls, focus styles, `prefers-reduced-motion` guards and form labels bound to their inputs. With one: tab the flow in order, read computed names and roles from the accessibility tree, confirm a visible focus indicator at every stop and run an automated audit. Report every check you could not run as `Not verified`.
+ **Format.** Group findings under the principle each violates, ordered by severity, one row per root cause listing every location it appears in:
  

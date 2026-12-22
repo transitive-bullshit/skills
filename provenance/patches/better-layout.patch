@@ -1,12 +1,32 @@
 diff --git a/SKILL.md b/SKILL.md
-index 5bff16d..95c89b8 100644
+index c89325f..ac849b4 100644
 --- a/SKILL.md
 +++ b/SKILL.md
-@@ -1,6 +1,6 @@
+@@ -1,13 +1,13 @@
  ---
  name: better-layout
--description: Helps with grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored.
+-description: Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored.
 +description: "Implement or review grouping, alignment, reading order, and responsive layout. Use for focused layout work."
  ---
  
  # Layout
+ 
+ This skill sets grouping, alignment, spacing and responsive structure. It then stress-tests that structure by resizing it, translating it and mirroring it for RTL.
+ 
+-Hit areas and focus behavior belong to `better-accessibility`. Radius and shadows belong to `better-ui`, and animation to `better-motion`. Line length, text spacing and truncation mechanics belong to `better-typography`. The words themselves belong to `better-writing`.
++Hit areas and focus behavior belong to `better-accessibility`. Radius, shadows and animation belong to `better-ui`. Line length, text spacing and truncation mechanics belong to `better-typography`. The words themselves belong to `better-writing`.
+ 
+ ## Show the failure, not the difference
+ 
+diff --git a/reporting.md b/reporting.md
+index 57ae184..2951005 100644
+--- a/reporting.md
++++ b/reporting.md
+@@ -1,6 +1,6 @@
+ # Reporting
+ 
+-The severity ladder and format for a standalone review. `better-interface` replaces both when it orchestrates.
++The severity ladder and format for a standalone review.
+ 
+ **Severity.** `HIGH` blocks content or an action at a supported viewport. Clipping or overlap at 320px width or 200% zoom is always `HIGH`, as is truncated content with no way to the full value. So is content past a scroll edge or behind a disclosure with no visible cue. `MEDIUM` harms hierarchy, reading order or adaptability. `LOW` is isolated alignment or spacing polish.
+ 

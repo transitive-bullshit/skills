@@ -1,18 +1,18 @@
 diff --git a/SKILL.md b/SKILL.md
-index e23e310..5430860 100644
+index 0939acb..f972034 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,17 +1,17 @@
  ---
  name: better-typography
--description: Sets and reviews how text renders in your product, from the type scale and spacing to font features, wrapping, truncation and punctuation.
+-description: Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.
 +description: "Implement or review type scale, wrapping, font rendering, and text spacing. Use for typography work in the existing design system."
  ---
  
  # Typography
  
--This skill sets and reviews how text renders, from the type scale and spacing to font loading, wrapping and punctuation. It writes every fix in the project's styling system, and the [cheat sheet](css-cheat-sheet.md) maps each declaration to its Tailwind utility.
-+This skill sets and reviews how text renders, from the type scale and spacing to font loading, wrapping and punctuation. Write fixes in the project’s styling system. Preserve established type tokens; treat values below as defaults where the project has no applicable choice. The [cheat sheet](css-cheat-sheet.md) maps each declaration to its Tailwind utility.
+-This skill sets and reviews how text renders, from the type scale and spacing to font loading, wrapping and punctuation. It writes every fix in the project's styling system, and the [cheat sheet](css-cheat-sheet.md) gives the Tailwind form of each declaration with no obvious utility.
++This skill sets and reviews how text renders, from the type scale and spacing to font loading, wrapping and punctuation. Write fixes in the project’s styling system. Preserve established type tokens; treat values below as defaults where the project has no applicable choice. The [cheat sheet](css-cheat-sheet.md) gives the Tailwind form of each declaration with no obvious utility.
  
  The words belong to `better-writing`, semantic heading structure to `better-accessibility` and spatial RTL layout to `better-layout`. Measure contrast with `better-colors`; whether it passes is `better-accessibility`'s.
  
@@ -23,21 +23,32 @@ index e23e310..5430860 100644
  
  Letter-spacing, pairing and scale ratios are heuristics. Report them only where they break the project's own scale. Never propose a new typeface, paid or free, unless the task asks for a type change.
  
-@@ -90,7 +90,7 @@ Color is the only part of a real underline that animates reliably. Any other und
+@@ -86,11 +86,11 @@ Rendered text uses typographic characters, never their keyboard stand-ins. Curly
+ 
+ Set `text-underline-position: from-font` and `text-decoration-thickness: from-font`, or tune `text-underline-offset` and thickness by hand. A dotted `text-decoration-style` hints that a word carries extra information, such as an abbreviation or a defined term. See the [underline recipes](details-and-accessibility.md#underlines).
+ 
+-Color is the only part of a real underline that animates reliably. Any other underline animation needs a separate element, and its motion is `better-motion`'s.
++Color is the only part of a real underline that animates reliably. Any other underline animation needs a separate element, and its motion is `better-ui`'s.
  
  ## Inputs at 16px on mobile
  
--iOS Safari zooms the whole page when an input's text is smaller than `16px`. Two fixes hold `16px` and look different, so ask which one the design wants:
-+iOS Safari zooms the whole page when an input's text is smaller than `16px`. Two approaches hold `16px`. Follow the established design; ask only if the unresolved choice materially changes the requested result:
+-iOS Safari zooms the whole page when an input's text is smaller than `16px`. Two fixes hold `16px` and look different, so ask which one the design wants, or offer both in a review:
++iOS Safari zooms the whole page when an input's text is smaller than `16px`. Two approaches hold `16px` and look different. Follow the established design; ask only if the unresolved choice materially changes the requested result:
  
  - Size the input up on mobile (`text-base sm:text-sm`). Changes how it looks on small screens.
  - Keep `font-size: 16px` and render the intended size with `transform: scale()`. Identical at every viewport, more code to maintain.
-@@ -151,7 +151,7 @@ Keep text selectable by default. `::selection` can carry brand into the reading
+diff --git a/reporting.md b/reporting.md
+index cc6b4cf..607af56 100644
+--- a/reporting.md
++++ b/reporting.md
+@@ -1,8 +1,8 @@
+ # Reporting
  
- ## Reporting
+-The severity ladder and format for a standalone review. `better-interface` replaces both when it orchestrates.
++The severity ladder and format for a standalone review.
  
--**Severity.** `HIGH` makes text unreadable, truncates content with no way back to it or clips text at 320px width or 200% zoom. The last two are `better-interface` escalation triggers, so they stay `HIGH` however minor the surface. `MEDIUM` breaks the type system or the visual heading hierarchy. `LOW` is isolated polish.
-+**Severity.** `HIGH` makes text unreadable, truncates content with no way back to it or clips text at 320px width or 200% zoom. The last two remain `HIGH` however minor the surface. `MEDIUM` breaks the type system or the visual heading hierarchy. `LOW` is isolated polish.
+-**Severity.** `HIGH` makes text unreadable, truncates content with no way back to it or clips text at 320px width or 200% zoom. The last two are `better-interface` escalation triggers, so they stay `HIGH` however minor the surface. `MEDIUM` misses an exact value under **Measured, not preferred** in [SKILL.md](SKILL.md), or breaks the type system or the visual heading hierarchy. `LOW` is isolated polish.
++**Severity.** `HIGH` makes text unreadable, truncates content with no way back to it or clips text at 320px width or 200% zoom. The last two remain `HIGH` however minor the surface. `MEDIUM` misses an exact value under **Measured, not preferred** in [SKILL.md](SKILL.md), or breaks the type system or the visual heading hierarchy. `LOW` is isolated polish.
  
- **Verification.** Without a browser, check declared size and weight per heading level, descending within each semantic section. Check declared line-height, units and measure. Check truncation rules against realistic string lengths. With one, compare computed values, then resize the viewport with real content to catch wrapping, lone last-line words and truncation. Report every check you could not run as `Not verified`.
+ **Format.** Group findings under the principle each violates, ordered by severity, one row per root cause listing every location it appears in:
  

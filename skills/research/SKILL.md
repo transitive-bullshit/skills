@@ -3,7 +3,7 @@ name: research
 description: "Investigate a question using primary sources and save cited findings. Use for research or documentation-gathering requests."
 ---
 
-Delegate research when it can run independently alongside useful work and the host supports it. Otherwise perform it directly; a simple lookup does not require a subagent.
+Delegate research when it can run independently alongside useful work and the host supports it. Start the agent with a fresh context window. Otherwise perform it directly; a simple lookup does not require a subagent.
 
 Its job:
 

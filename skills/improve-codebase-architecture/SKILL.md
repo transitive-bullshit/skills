@@ -26,7 +26,7 @@ For exploration, present candidates and let the user select a direction. If the 
 
 Read the project’s existing domain glossary and relevant ADRs before proposing changes.
 
-Inspect the selected scope directly, or delegate independent areas when parallel review helps and the host supports it. Look for concrete friction:
+Inspect the selected scope directly, or delegate independent areas to sub-agents with fresh context windows when parallel review helps and the host supports it. Look for concrete friction:
 
 - Where does understanding one concept require bouncing between many small modules?
 - Where are modules **shallow**, with an interface nearly as complex as the implementation?

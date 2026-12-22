@@ -1,5 +1,24 @@
+diff --git a/ADR-FORMAT.md b/ADR-FORMAT.md
+index 274ca5e..d7e61f3 100644
+--- a/ADR-FORMAT.md
++++ b/ADR-FORMAT.md
+@@ -18,13 +18,10 @@ That's it. An ADR can be a single paragraph. The value is in recording *that* a
+ 
+ Only include these when they add genuine value. Most ADRs won't need them.
+ 
++- **Status** frontmatter (`proposed | accepted | deprecated | superseded by ADR-NNNN`): useful when decisions are revisited
+ - **Considered Options**: only when the rejected alternatives are worth remembering
+ - **Consequences**: only when non-obvious downstream effects need to be called out
+ 
+-## When a decision changes
+-
+-The code says _what_ the app does, and stays the source of truth for it. An ADR adds _why_. When the code moves on from an ADR, write a new ADR for the new decision, list the old approach in its Considered Options ("we did this, and dropped it, because..."), and delete the old ADR. Git keeps it. Also delete any ADR that fails the bar below.
+-
+ ## Numbering
+ 
+ Scan `docs/adr/` for the highest existing number and increment by one.
 diff --git a/GLOSSARY-FORMAT.md b/GLOSSARY-FORMAT.md
-index 9c0b4c7..1950c50 100644
+index 09f5f79..496be51 100644
 --- a/GLOSSARY-FORMAT.md
 +++ b/GLOSSARY-FORMAT.md
 @@ -1,4 +1,6 @@
@@ -10,7 +29,7 @@ index 9c0b4c7..1950c50 100644
  
  ## Structure
  
-@@ -55,6 +57,6 @@ The skill infers which structure applies:
+@@ -56,6 +58,6 @@ The skill infers which structure applies:
  
  - If `GLOSSARY-MAP.md` exists, read it to find contexts
  - If only a root `GLOSSARY.md` exists, single context
@@ -19,7 +38,7 @@ index 9c0b4c7..1950c50 100644
  
  When multiple contexts exist, infer which one the current topic relates to. If unclear, ask.
 diff --git a/SKILL.md b/SKILL.md
-index a4438c6..5a1a4b9 100644
+index 310b16e..9cae81a 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,12 +1,14 @@
@@ -37,7 +56,7 @@ index a4438c6..5a1a4b9 100644
 +
  ## File structure
  
- Most repos have a single context:
+ Most repos have a single [bounded context](https://martinfowler.com/bliki/BoundedContext.html), in the DDD sense:
 @@ -37,7 +39,7 @@ If a `GLOSSARY-MAP.md` exists at the root, the repo has multiple contexts. The m
  │       └── docs/adr/
  ```

@@ -1,5 +1,5 @@
 diff --git a/SKILL.md b/SKILL.md
-index fecee97..099202b 100644
+index ffc9eb8..fb052aa 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,9 +1,9 @@
@@ -9,8 +9,8 @@ index fecee97..099202b 100644
 +description: "Investigate a question using primary sources and save cited findings. Use for research or documentation-gathering requests."
  ---
  
--Spin up a **background agent** to do the research, so you keep working while it reads.
-+Delegate research when it can run independently alongside useful work and the host supports it. Otherwise perform it directly; a simple lookup does not require a subagent.
+-Spin up a **background agent** to do the research, so you keep working while it reads. Start it with a fresh context window.
++Delegate research when it can run independently alongside useful work and the host supports it. Start the agent with a fresh context window. Otherwise perform it directly; a simple lookup does not require a subagent.
  
  Its job:
  

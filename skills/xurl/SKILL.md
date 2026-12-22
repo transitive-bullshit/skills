@@ -37,7 +37,7 @@ For authorized posts/replies, prefer a supported `bird` command. Use `xurl` for 
 ## Secret safety
 
 - Never read, print, summarize, upload, or inspect `~/.xurl`.
-- Never ask user to paste tokens/secrets into chat.
+- Never ask user to paste tokens/secrets into chat. Have them enter credentials in the local CLI prompt.
 - Do not run auth commands with inline secrets.
 - Do not use `--verbose` in agent sessions; it can expose auth headers.
 - Check auth with `xurl auth status`.
@@ -84,7 +84,7 @@ xurl media status MEDIA_ID
 xurl post "caption" --media-id MEDIA_ID
 ```
 
-Videos may need processing; poll `media status`.
+For video, wait for successful processing before posting. Stop and report a failed status or timeout instead of posting an unready upload.
 
 ## Auth/app management
 

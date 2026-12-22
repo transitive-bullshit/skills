@@ -11,7 +11,7 @@ Follow the repository’s existing glossary paths and format, including `CONTEXT
 
 ## File structure
 
-Most repos have a single context:
+Most repos have a single [bounded context](https://martinfowler.com/bliki/BoundedContext.html), in the DDD sense:
 
 ```
 /
