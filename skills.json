@@ -770,14 +770,14 @@
           "Accepted upstream instruction to word yes/no questions so yes accepts the recommended answer.",
           "Preserved optional, useful parallel research instead of mandatory delegation for every fact.",
           "Preserved existing invocation metadata and opt-in interviewing behavior.",
-          "Accepted upstream changes to hold questions while sub-agents explore, use fresh context windows, and require every fact looked up."
+          "Accepted fresh context windows and requiring every fact looked up; kept asking independent questions while sub-agents explore, by user decision."
         ],
         "reconciliation": "Historical upstream base is unknown; compared current source with exact latest upstream and preserved intentional local behavior. No historical baseline invented.",
         "upstreamHeadAtRefresh": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
         "preservedInvocationMetadata": true,
         "snapshotSha256": "d09aa204c047ebd96d9bab7b11db777edce98c5904aa245c17643af7ad5cb128",
-        "patchSha256": "d018f7fd7de1abf2e8a3367af35a60db07b759b1c28f32871dc90d1071fee792",
-        "effectiveSha256": "f8da0a839db5d6ad279faa638a0d21522e5611d72b0776075a0ec011a24b0d68"
+        "patchSha256": "1cff2e199bc0fb6e522ea0d958b34086e090f307758ee0b5f64368e00db08f45",
+        "effectiveSha256": "45aff4ed9d666cc60a6bd6322c1f460c1beee1e44292a1ade27d53946d96041f"
       }
     },
     "impeccable": {
