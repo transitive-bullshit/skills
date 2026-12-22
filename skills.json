@@ -1372,6 +1372,39 @@
         "effectiveSha256": "84222df3a4a3051744dc3efd9e3027bd40d3ef2edfd013db7781f6c3daf00863"
       }
     },
+    "write-like-me": {
+      "path": "skills/write-like-me",
+      "origin": {
+        "kind": "adopted",
+        "repository": "gist:hammer-mt/200d26db9beebc42b6c81486c48cd4a1",
+        "path": "SKILL.md",
+        "commit": "2081b6fd0c931831d83f29f4c6598a019cbe352c",
+        "baseline": "Pristine pinned upstream snapshot plus recorded local patch",
+        "url": "https://gist.github.com/hammer-mt/200d26db9beebc42b6c81486c48cd4a1",
+        "license": {
+          "status": "unresolved",
+          "reason": "GitHub gist with no license declaration or license text at the pinned commit."
+        }
+      },
+      "requires": [],
+      "upstream": {
+        "snapshot": "provenance/upstream/write-like-me",
+        "patch": "provenance/patches/write-like-me.patch",
+        "checkedAt": "2026-11-17",
+        "status": "added",
+        "localChanges": [],
+        "snapshotSha256": "4b077b3a2890a9d11ac53a08f27dab5a794a5113868a860f38dc2c903263f47c",
+        "patchSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "effectiveSha256": "4b077b3a2890a9d11ac53a08f27dab5a794a5113868a860f38dc2c903263f47c"
+      }
+    },
+    "write-like-travis-fischer": {
+      "path": "skills/write-like-travis-fischer",
+      "origin": {
+        "kind": "personal"
+      },
+      "requires": []
+    },
     "write-skills": {
       "path": "skills/write-skills",
       "requires": [],
@@ -1499,7 +1532,11 @@
       "skills": ["midjourney-images"]
     },
     "personal": {
-      "skills": ["personal-notion-projects", "vercel-optimize"]
+      "skills": [
+        "personal-notion-projects",
+        "vercel-optimize",
+        "write-like-travis-fischer"
+      ]
     },
     "social": {
       "skills": ["xurl"]
@@ -1515,7 +1552,7 @@
     },
     "current": {
       "extends": ["mac", "personal", "social", "archive"],
-      "skills": ["find-skills", "retro"]
+      "skills": ["find-skills", "retro", "write-like-me"]
     }
   }
 }
