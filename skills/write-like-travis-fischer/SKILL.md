@@ -1,6 +1,7 @@
 ---
 name: write-like-travis-fischer
 description: Write, rewrite or edit in Travis Fischer's voice. Use when asked to draft, redraft or edit a piece as Travis Fischer, to "write like Travis", or to make a draft sound like Travis Fischer.
+disable-model-invocation: true
 ---
 
 # Write like Travis Fischer

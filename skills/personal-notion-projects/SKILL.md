@@ -1,6 +1,7 @@
 ---
 name: personal-notion-projects
 description: Explicitly invoked workflow for adding project drafts to Travis Fischer's personal Notion CMS and, when separately requested, syncing human-approved content to his personal website.
+disable-model-invocation: true
 ---
 
 # Personal Notion Projects

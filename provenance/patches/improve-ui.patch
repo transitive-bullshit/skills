@@ -1,12 +1,13 @@
 diff --git a/SKILL.md b/SKILL.md
-index c3ed42a..4099c35 100644
+index c3ed42a..b49a2f5 100644
 --- a/SKILL.md
 +++ b/SKILL.md
-@@ -1,116 +1,26 @@
+@@ -1,116 +1,27 @@
  ---
  name: improve-ui
 -description: Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contained implementation plans for another agent. Strictly read-only on product source. Use when asked to review, refine, improve, or clean up an interface without replacing its identity; investigate design-system drift; or prepare a design handoff.
 +description: "Audit an interface for design inconsistencies and prepare implementation plans. Use for explicit UI audits, design-system drift reviews, or planning requests."
++disable-model-invocation: true
  ---
  
 -# Improve UI
@@ -131,3 +132,15 @@ index c3ed42a..4099c35 100644
 -
 -If asked to reconcile, recheck existing plans against current source and documented decisions; update stale evidence, affected surfaces, and status.
 +Complete the requested audit, plans, or implementation and report the scope, evidence, verification, and any concrete remaining blocker. Future optional work is not a reason to stop the authorized task early.
+diff --git a/agents/openai.yaml b/agents/openai.yaml
+index 54b7aa8..09f3783 100644
+--- a/agents/openai.yaml
++++ b/agents/openai.yaml
+@@ -8,6 +8,5 @@ policy:
+   products:
+   - chatgpt
+   - codex
+-  - api
+   - atlas
+-  allow_implicit_invocation: true
++  allow_implicit_invocation: false

@@ -1,6 +1,7 @@
 ---
 name: improve-ui
 description: "Audit an interface for design inconsistencies and prepare implementation plans. Use for explicit UI audits, design-system drift reviews, or planning requests."
+disable-model-invocation: true
 ---
 
 # UI design audit

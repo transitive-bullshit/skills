@@ -26,10 +26,18 @@ index 0000000..c92e086
 +OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 +SOFTWARE.
 diff --git a/SKILL.md b/SKILL.md
-index 505e36e..ed2927f 100644
+index 505e36e..33e5e9e 100644
 --- a/SKILL.md
 +++ b/SKILL.md
-@@ -56,15 +56,18 @@ fuzzy wish.
+@@ -1,6 +1,7 @@
+ ---
+ name: eval-skills
+ description: Eval and improve a skill against golden cases — run the target skill blind in a fresh, context-free subagent on each example input, grade the artifact against the expected outcome, and let the gaps drive the edits. Use when the user wants to test/eval/improve/harden a skill, says "this skill keeps producing X / keeps missing Y", or hands a skill plus example input→expected-output pairs. Pairs with [write-skills](../write-skills/SKILL.md) (the authoring principles every fix obeys).
++disable-model-invocation: true
+ ---
+ 
+ # Eval Skills
+@@ -56,15 +57,18 @@ fuzzy wish.
     skill can't touch the live checkout and each case starts clean. Prefer
     capturing the artifact from the runner's final message — if the skill's
     output is a plan or text, ask for it inline and nothing hits disk to leak.
@@ -55,7 +63,7 @@ index 505e36e..ed2927f 100644
  
  3. **Grade with a separate judge that applies judgment.** Hand a fresh judge
     the artifact, the bar, and the skill's **first principles** — so it grades
-@@ -117,9 +120,9 @@ movement legible — this is the evidence the skill actually improved.
+@@ -117,9 +121,9 @@ movement legible — this is the evidence the skill actually improved.
  - **Test judgment, not conformance.** The bar is a standard the work must
    clear, never a checklist of the answer. If you find yourself listing the
    exact pieces you expect, you've stopped evaluating the skill.
@@ -68,3 +76,11 @@ index 505e36e..ed2927f 100644
  - One fresh agent per case per run — no shared context, so no cross-case
    learning inflates a later case.
  - Grade against the bar, not against the other artifacts, and not on a
+diff --git b/agents/openai.yaml b/agents/openai.yaml
+new file mode 100644
+index 0000000..5b1f887
+--- /dev/null
++++ b/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false

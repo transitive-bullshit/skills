@@ -597,13 +597,14 @@
         "checkedAt": "2026-10-11",
         "status": "added",
         "localChanges": [
-          "Retain automatic invocation and upstream evaluation workflow.",
+          "Retain upstream evaluation workflow.",
           "Use a real isolation boundary and preserve unrelated local edits when cleaning evaluation artifacts.",
-          "Package the upstream MIT notice alongside the effective skill."
+          "Package the upstream MIT notice alongside the effective skill.",
+          "Require explicit invocation in Codex metadata and cross-client frontmatter."
         ],
         "snapshotSha256": "35131b6cfce66ffbe4804c93f7dc00aea2f80e26b0484f80cde3504948481612",
-        "patchSha256": "7d90388635bf641695dce79f30044a285d24390f1b1bd7055b771312561e88b8",
-        "effectiveSha256": "61b667598c8895d722e23fd6dc694824c4a7fa453195fb2a48e74954490bcf42"
+        "patchSha256": "851ad54cc5ce8ae9393c02de0dc610361335baa9b9628acb59a16e98fcfe9437",
+        "effectiveSha256": "ceaa498d019970355dfd1e28faec02b9d89e33fb1f9aa8e44af5c995e4151b01"
       }
     },
     "find-skills": {
@@ -809,13 +810,14 @@
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
-          "Preserve existing Codex invocation policy and UI metadata."
+          "Preserve existing Codex invocation policy and UI metadata.",
+          "Require explicit invocation in Codex metadata and cross-client frontmatter."
         ],
         "sourceSkillSha256": "5fb0d412928c03e62d2536adfd878ad6aad6f9ce343956aa4f7164da06da3459",
-        "effectiveSkillSha256": "fd39b58cfea8809944f760eb9457ec1b5b48f5f3464258cb09d0d6b9ece218f2",
+        "effectiveSkillSha256": "ae95496866022439be50a4bfafd60658d19b05fe6ed48a44abfc178ac97ce377",
         "snapshotSha256": "074405d832b1ff333a7a1f437b8cdfad1274c2cdbbd7c63bc1634f70aa5fa1b2",
-        "patchSha256": "35d9fd6f98c766198dc73160eaa41b361df8bc1f6679157ca72f9dadcf3aee3f",
-        "effectiveSha256": "2d90453874e6c172e972ca33075c750bd76135e4214435265aff50a35eb39dd0"
+        "patchSha256": "18ab52de57fec6def560e8fb50154156750747edba2c9fe647a1d835f0c01565",
+        "effectiveSha256": "432201cb0bce5069284f3d1224fdb653b3d03911d704e6ef2d1282721002238c"
       }
     },
     "implement": {
@@ -921,14 +923,16 @@
         "status": "latest",
         "localChanges": [
           "Preserve the existing concise, scoped discovery description.",
-          "Preserve existing Codex invocation policy and UI metadata.",
-          "Retain scoped, evidence-based review and direct completion of requested plans or implementation without redundant selection gates."
+          "Preserve existing Codex UI metadata.",
+          "Drop the `api` product entry, which makes Codex 0.177.4 discard the invocation policy.",
+          "Retain scoped, evidence-based review and direct completion of requested plans or implementation without redundant selection gates.",
+          "Require explicit invocation in Codex metadata and cross-client frontmatter."
         ],
         "sourceSkillSha256": "fa2ac808f6d9dab7bb3620880b014d2c18e227e5b006102856038096e573e69a",
-        "effectiveSkillSha256": "d8a227a4e54428f41066bdeec3d3b3d2247d5903bac482c127d0e3b8cc2d14b3",
+        "effectiveSkillSha256": "3aacbdac708a5f665b3b695b3b11354106537fe7d42dc4b2fe32828515fd4ccf",
         "snapshotSha256": "6783555cf8737322ee28c14779e2ce0a11856592fd4c97fbda299eb0e382feb5",
-        "patchSha256": "81f0f6c7c5bee81889aa2eb483cb52d155237536c05fe34516d0d25e719f997a",
-        "effectiveSha256": "71037c4ae85f2ff14dbed04f7fe7f2f00459159a6f2f7f34cd5089c6dbe78acb"
+        "patchSha256": "e3fb41bab72a687737f6fb376db12810df0c32972b554ec679a02a4e698c3929",
+        "effectiveSha256": "9dcae480c450618ed6d75267f620aad561adee32d8b444863d27051870d19ce1"
       }
     },
     "init-git-repo": {
@@ -1407,10 +1411,12 @@
         "patch": "provenance/patches/write-like-me.patch",
         "checkedAt": "2026-11-17",
         "status": "added",
-        "localChanges": [],
+        "localChanges": [
+          "Require explicit invocation in Codex metadata and cross-client frontmatter."
+        ],
         "snapshotSha256": "4b077b3a2890a9d11ac53a08f27dab5a794a5113868a860f38dc2c903263f47c",
-        "patchSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "effectiveSha256": "4b077b3a2890a9d11ac53a08f27dab5a794a5113868a860f38dc2c903263f47c"
+        "patchSha256": "75254341a75e02d5e4f1b11c4d177f0a83c0d3d1f91ffd2eda8eadbacf04818e",
+        "effectiveSha256": "45b7da0d8ff61a97ed699939d7e90ffc80f6c80ce958a94bedfd8310ef935edd"
       }
     },
     "write-like-travis-fischer": {

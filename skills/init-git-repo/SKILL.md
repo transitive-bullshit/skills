@@ -1,6 +1,7 @@
 ---
 name: init-git-repo
 description: "Turn a local project into a clean, shareable Git repo that follows the user's conventions. Covers: an audit and cleanup (large files, secrets, private or copyrighted material, local paths); the baseline files (license, .editorconfig, .gitignore base); a deliberate large-file policy (ignore, host on R2, or Git LFS); lockfiles plus the user's TypeScript setup (pnpm, @fisch0920/config, oxlint, oxfmt); a minimal offline GitHub Actions test.yml pinned with actions-up; and readme.md (marketing), contributing.md (technical), and AGENTS.md. Use when initializing, publishing, or open-sourcing a local workspace, or when setting up a new TypeScript or JavaScript repo."
+disable-model-invocation: true
 ---
 
 # Initialize a shareable Git repo

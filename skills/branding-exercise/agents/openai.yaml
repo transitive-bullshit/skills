@@ -1,3 +1,5 @@
 interface:
   display_name: 'Branding Exercise'
   short_description: 'Explore and establish a complete brand identity'
+policy:
+  allow_implicit_invocation: false

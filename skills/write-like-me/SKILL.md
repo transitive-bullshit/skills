@@ -1,6 +1,7 @@
 ---
 name: write-like-me
 description: Build a "write like <name>" skill from someone's own writing. Takes a folder of their pieces, writes a baseline style guide the normal way, builds a blind eval that checks drafts against their real writing, then runs autoresearch to tune the guide for a specific writing model (Claude, Codex/GPT or Antigravity/Gemini). Installs the result as a write-like-<name> skill. Use when someone says "write like me", "make a skill of my writing style", "clone my voice", "build my voice profile from my posts", or "tune a style guide for <model>".
+disable-model-invocation: true
 ---
 
 # Write like me

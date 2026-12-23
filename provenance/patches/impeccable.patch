@@ -1,15 +1,18 @@
 diff --git a/SKILL.md b/SKILL.md
-index 6c1a5ae..1655950 100644
+index 6c1a5ae..db1cfe0 100644
 --- a/SKILL.md
 +++ b/SKILL.md
-@@ -1,6 +1,6 @@
+@@ -1,8 +1,9 @@
  ---
  name: impeccable
 -description: "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bolder, loud UI quieter, or ambitious visual effects. Not for backend-only or non-UI tasks."
 +description: "Design or critique a frontend interface when explicitly invoked. Use the relevant design workflow while preserving the project’s identity."
  metadata:
    version: 4.6.0
++disable-model-invocation: true
  ---
+ 
+ This skill gives you the tools and permission to make design that earns the name out-of-distribution craft. Work as an award-winning design director would: production-grade code, a clear POV, a deep grasp of what the client and its users need, and exceptional craft.
 diff --git a/agents/openai.yaml b/agents/openai.yaml
 index e86d8a9..63d36ba 100644
 --- a/agents/openai.yaml
